@@ -1,0 +1,37 @@
+---
+title: "Darrell Yao Syelemy Hausmel Assa"
+toc: false
+---
+
+## Présentation
+
+![Portrait de Assa Yao Syelemy Hausmel Darrell](images/portrait.jpg){.portrait width=140 height=191}
+
+Je suis étudiant et je m’intéresse à l’analyse de données et aux questions économiques et sociales. Au fil de mon parcours, je développe mes compétences en programmation avec R et en communication des résultats. Ce site présente mon parcours, mes compétences et mes projets.
+
+## Intérêts
+
+ 
+Je suis étudiant au baccalauréat multidisciplinaire à l’Université Laval depuis l’hiver 2023. Mon parcours associe la statistique, l’économie et une formation complémentaire en mathématiques.
+
+Je m’intéresse à l’analyse de données économiques et à la rédaction de rapports qui permettent de comprendre les résultats d’une analyse. Mes projets universitaires mobilisent notamment la régression et l’analyse de données avec R.
+
+Ce site présente une sélection de mes travaux .
+
+## Explorer mes travaux
+
+- [Parcours et compétences](parcours.qmd)
+- [Réalisations commentées](realisations.qmd)
+- [Déclaration IA](declaration-ia.qmd)
+
+::: {.callout-note}
+## Site en préparation
+Deux réalisations sont présentées. La relecture personnelle, les réflexions sur les apprentissages et la validation des informations publiques restent à finaliser.
+:::
+
+
+## Liens
+
+- GitHub: <https://github.com/identifiant>
+- Site publié: <https://identifiant.github.io/nom-du-depot/>
+- Portfolio public ou trace publique, si autorisé: <lien>

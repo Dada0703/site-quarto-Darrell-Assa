@@ -1,0 +1,76 @@
+---
+title: "Réalisations"
+---
+
+## Explorer les séismes avec R {#portfolio}
+
+### Contexte et production
+
+Dans mon portfolio STT-4230, le travail de la semaine 6 explore les données publiques intégrées à R dans le jeu de données `quakes`. Le script examine notamment la relation entre la magnitude et le nombre de stations ayant rapporté chaque événement.
+
+Il produit des graphiques de fréquences, un histogramme et un nuage de points. Il compare ensuite une droite de régression linéaire et une courbe de lissage LOWESS.
+
+### Outils et choix technique
+
+Les fonctions graphiques de base de R permettent de comparer plusieurs représentations sans dépendance supplémentaire. Le décalage aléatoire des points avec `jitter()` aide à distinguer les observations qui se superposent. Le script fixe une graine avec `set.seed(123)` avant ce décalage pour rendre cette représentation reproductible.
+
+La régression résume la relation par une droite. LOWESS aide à examiner si cette forme simplifie trop la tendance observée. Le choix de la représentation dépend donc de la question et de la superposition des observations.
+
+### Vérifications
+
+Lors de la préparation de ce site, le modèle `lm(stations ~ mag, data = quakes)` a été recalculé avec R. Le jeu de données comprend 1 000 observations et l’erreur standard résiduelle arrondie à une décimale vaut 11,5 stations.
+
+Cette vérification ciblée porte sur le modèle et son indicateur numérique. Le script complet du portfolio reste à exécuter dans une session propre.
+
+### Compétences et limites
+
+Cette trace montre une pratique de la visualisation exploratoire, de la régression simple et de la comparaison de représentations.
+
+L’erreur résiduelle décrit les écarts au modèle ajusté. Une amélioration serait de compléter l’analyse par les diagnostics des résidus et une évaluation sur des observations réservées. Le nombre de stations dépend aussi des conditions de détection et de la couverture du réseau.
+
+Le cours d’analyse de données que j’avais déjà suivi m’avait familiarisé avec l’ACP. La compréhension de la méthode m’a donc posé peu de difficultés. Les principales difficultés ont été de corriger les erreurs de programmation, de créer les quiz du tutoriel et d’apprendre à utiliser Quarto dans le cadre du cours. Ce travail m’a permis de développer ma pratique du débogage et de la création de supports pédagogiques. Je souhaite encore gagner en autonomie dans ces tâches.
+
+### Trace source
+
+Portfolio individuel, `semaines/semaine-06/labo semaine 06.R`. Le dépôt est accessible sur authentification. Cette page en présente une synthèse publique.
+
+## Expliquer l’ACP par un tutoriel interactif {#projet}
+
+### Contexte et production collective
+
+Le projet de l’équipe 05 est un tutoriel sur l’analyse en composantes principales avec R. Il explique la préparation des variables, le choix des axes et l’interprétation des résultats à partir de données socioéconomiques agrégées du Recensement 2021 de Statistique Canada.
+
+La version consultée comporte une application à une base canadienne de 293 divisions de recensement et 13 indicateurs quantitatifs. Elle contient notamment une expérience sur les unités de mesure et une projection dont on peut faire varier l’angle.
+
+### Contribution personnelle
+
+Ma contribution porte sur l’introduction et les principes de la méthode. Sous le compte GitHub Dada0703, j’ai travaillé sur les explications du centrage-réduction, de la construction des axes et de la projection. Ces éléments sont documentés notamment dans le commit 32ac196 du projet collectif.
+
+### Outils et choix technique
+
+Le tutoriel utilise R Markdown, `learnr` et Shiny pour les exercices et les interactions. Il mobilise notamment `prcomp()`, FactoMineR et factoextra pour l’ACP et sa représentation.
+
+Le centrage-réduction est pertinent lorsque les indicateurs ont des unités différentes. Dans l’expérience proposée, exprimer le revenu en dollars ou en milliers de dollars conduit aux mêmes coefficients au carré après réduction.
+
+Le tutoriel nécessite un serveur R pour ses interactions Shiny. Le site personnel présente sa démarche dans une page statique compatible avec GitHub Pages.
+
+### Vérifications
+
+Lors de la préparation du site, les 13 indicateurs ont été contrôlés pour vérifier leur type numérique, l’absence de valeurs manquantes et une variance strictement positive. Une ACP centrée-réduite a ensuite été recalculée. Les deux premiers axes conservent environ 62,6 % de la variance totale.
+
+L’invariance des coefficients au carré après conversion du revenu en milliers de dollars et réduction a également été vérifiée numériquement, avec une tolérance de 10 puissance moins 10.
+
+Ces contrôles ont été effectués dans R pour préparer cette synthèse. Le fonctionnement complet des interactions du tutoriel reste à vérifier dans son environnement Shiny.
+
+### Compétences et limites
+
+La réalisation collective associe explication statistique, programmation et conception pédagogique. L’ACP permet d’explorer des profils territoriaux. Les résultats dépendent du choix des variables et de leur préparation.
+
+La proposition initiale mentionne le Québec tandis que la version actuelle utilise aussi une base canadienne. Harmoniser la documentation avec le périmètre effectivement analysé constitue une amélioration concrète.
+
+Le cours d’analyse de données que j’avais déjà suivi m’avait familiarisé avec l’ACP. La compréhension de la méthode m’a donc posé peu de difficultés. Les principales difficultés ont été de corriger les erreurs de programmation, de créer les quiz du tutoriel et d’apprendre à utiliser Quarto dans le cadre du cours. Ce travail m’a permis de développer ma pratique du débogage et de la création de supports pédagogiques. Je souhaite encore gagner en autonomie dans ces tâches.
+
+### Trace source
+
+Projet de l’équipe 05, `reports/tutoriel_acp.Rmd`, version consultée au commit `f6a8c4e`. Le dépôt source reste sur authentification. Les fichiers internes et les données sont conservés dans le projet.
+

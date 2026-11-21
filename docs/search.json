@@ -1,0 +1,114 @@
+[
+  {
+    "objectID": "realisations.html",
+    "href": "realisations.html",
+    "title": "Réalisations",
+    "section": "",
+    "text": "Dans mon portfolio STT-4230, le travail de la semaine 6 explore les données publiques intégrées à R dans le jeu de données quakes. Le script examine notamment la relation entre la magnitude et le nombre de stations ayant rapporté chaque événement.\nIl produit des graphiques de fréquences, un histogramme et un nuage de points. Il compare ensuite une droite de régression linéaire et une courbe de lissage LOWESS.\n\n\n\nLes fonctions graphiques de base de R permettent de comparer plusieurs représentations sans dépendance supplémentaire. Le décalage aléatoire des points avec jitter() aide à distinguer les observations qui se superposent. Le script fixe une graine avec set.seed(123) avant ce décalage pour rendre cette représentation reproductible.\nLa régression résume la relation par une droite. LOWESS aide à examiner si cette forme simplifie trop la tendance observée. Le choix de la représentation dépend donc de la question et de la superposition des observations.\n\n\n\nLors de la préparation de ce site, le modèle lm(stations ~ mag, data = quakes) a été recalculé avec R. Le jeu de données comprend 1 000 observations et l’erreur standard résiduelle arrondie à une décimale vaut 11,5 stations.\nCette vérification ciblée porte sur le modèle et son indicateur numérique. Le script complet du portfolio reste à exécuter dans une session propre.\n\n\n\nCette trace montre une pratique de la visualisation exploratoire, de la régression simple et de la comparaison de représentations.\nL’erreur résiduelle décrit les écarts au modèle ajusté. Une amélioration serait de compléter l’analyse par les diagnostics des résidus et une évaluation sur des observations réservées. Le nombre de stations dépend aussi des conditions de détection et de la couverture du réseau.\nLe cours d’analyse de données que j’avais déjà suivi m’avait familiarisé avec l’ACP. La compréhension de la méthode m’a donc posé peu de difficultés. Les principales difficultés ont été de corriger les erreurs de programmation, de créer les quiz du tutoriel et d’apprendre à utiliser Quarto dans le cadre du cours. Ce travail m’a permis de développer ma pratique du débogage et de la création de supports pédagogiques. Je souhaite encore gagner en autonomie dans ces tâches.\n\n\n\nPortfolio individuel, semaines/semaine-06/labo semaine 06.R. Le dépôt est accessible sur authentification. Cette page en présente une synthèse publique."
+  },
+  {
+    "objectID": "realisations.html#portfolio",
+    "href": "realisations.html#portfolio",
+    "title": "Réalisations",
+    "section": "",
+    "text": "Dans mon portfolio STT-4230, le travail de la semaine 6 explore les données publiques intégrées à R dans le jeu de données quakes. Le script examine notamment la relation entre la magnitude et le nombre de stations ayant rapporté chaque événement.\nIl produit des graphiques de fréquences, un histogramme et un nuage de points. Il compare ensuite une droite de régression linéaire et une courbe de lissage LOWESS.\n\n\n\nLes fonctions graphiques de base de R permettent de comparer plusieurs représentations sans dépendance supplémentaire. Le décalage aléatoire des points avec jitter() aide à distinguer les observations qui se superposent. Le script fixe une graine avec set.seed(123) avant ce décalage pour rendre cette représentation reproductible.\nLa régression résume la relation par une droite. LOWESS aide à examiner si cette forme simplifie trop la tendance observée. Le choix de la représentation dépend donc de la question et de la superposition des observations.\n\n\n\nLors de la préparation de ce site, le modèle lm(stations ~ mag, data = quakes) a été recalculé avec R. Le jeu de données comprend 1 000 observations et l’erreur standard résiduelle arrondie à une décimale vaut 11,5 stations.\nCette vérification ciblée porte sur le modèle et son indicateur numérique. Le script complet du portfolio reste à exécuter dans une session propre.\n\n\n\nCette trace montre une pratique de la visualisation exploratoire, de la régression simple et de la comparaison de représentations.\nL’erreur résiduelle décrit les écarts au modèle ajusté. Une amélioration serait de compléter l’analyse par les diagnostics des résidus et une évaluation sur des observations réservées. Le nombre de stations dépend aussi des conditions de détection et de la couverture du réseau.\nLe cours d’analyse de données que j’avais déjà suivi m’avait familiarisé avec l’ACP. La compréhension de la méthode m’a donc posé peu de difficultés. Les principales difficultés ont été de corriger les erreurs de programmation, de créer les quiz du tutoriel et d’apprendre à utiliser Quarto dans le cadre du cours. Ce travail m’a permis de développer ma pratique du débogage et de la création de supports pédagogiques. Je souhaite encore gagner en autonomie dans ces tâches.\n\n\n\nPortfolio individuel, semaines/semaine-06/labo semaine 06.R. Le dépôt est accessible sur authentification. Cette page en présente une synthèse publique."
+  },
+  {
+    "objectID": "realisations.html#projet",
+    "href": "realisations.html#projet",
+    "title": "Réalisations",
+    "section": "Expliquer l’ACP par un tutoriel interactif",
+    "text": "Expliquer l’ACP par un tutoriel interactif\n\nContexte et production collective\nLe projet de l’équipe 05 est un tutoriel sur l’analyse en composantes principales avec R. Il explique la préparation des variables, le choix des axes et l’interprétation des résultats à partir de données socioéconomiques agrégées du Recensement 2021 de Statistique Canada.\nLa version consultée comporte une application à une base canadienne de 293 divisions de recensement et 13 indicateurs quantitatifs. Elle contient notamment une expérience sur les unités de mesure et une projection dont on peut faire varier l’angle.\n\n\nContribution personnelle\nMa contribution porte sur l’introduction et les principes de la méthode. Sous le compte GitHub Dada0703, j’ai travaillé sur les explications du centrage-réduction, de la construction des axes et de la projection. Ces éléments sont documentés notamment dans le commit 32ac196 du projet collectif.\n\n\nOutils et choix technique\nLe tutoriel utilise R Markdown, learnr et Shiny pour les exercices et les interactions. Il mobilise notamment prcomp(), FactoMineR et factoextra pour l’ACP et sa représentation.\nLe centrage-réduction est pertinent lorsque les indicateurs ont des unités différentes. Dans l’expérience proposée, exprimer le revenu en dollars ou en milliers de dollars conduit aux mêmes coefficients au carré après réduction.\nLe tutoriel nécessite un serveur R pour ses interactions Shiny. Le site personnel présente sa démarche dans une page statique compatible avec GitHub Pages.\n\n\nVérifications\nLors de la préparation du site, les 13 indicateurs ont été contrôlés pour vérifier leur type numérique, l’absence de valeurs manquantes et une variance strictement positive. Une ACP centrée-réduite a ensuite été recalculée. Les deux premiers axes conservent environ 62,6 % de la variance totale.\nL’invariance des coefficients au carré après conversion du revenu en milliers de dollars et réduction a également été vérifiée numériquement, avec une tolérance de 10 puissance moins 10.\nCes contrôles ont été effectués dans R pour préparer cette synthèse. Le fonctionnement complet des interactions du tutoriel reste à vérifier dans son environnement Shiny.\n\n\nCompétences et limites\nLa réalisation collective associe explication statistique, programmation et conception pédagogique. L’ACP permet d’explorer des profils territoriaux. Les résultats dépendent du choix des variables et de leur préparation.\nLa proposition initiale mentionne le Québec tandis que la version actuelle utilise aussi une base canadienne. Harmoniser la documentation avec le périmètre effectivement analysé constitue une amélioration concrète.\nLe cours d’analyse de données que j’avais déjà suivi m’avait familiarisé avec l’ACP. La compréhension de la méthode m’a donc posé peu de difficultés. Les principales difficultés ont été de corriger les erreurs de programmation, de créer les quiz du tutoriel et d’apprendre à utiliser Quarto dans le cadre du cours. Ce travail m’a permis de développer ma pratique du débogage et de la création de supports pédagogiques. Je souhaite encore gagner en autonomie dans ces tâches.\n\n\nTrace source\nProjet de l’équipe 05, reports/tutoriel_acp.Rmd, version consultée au commit f6a8c4e. Le dépôt source reste sur authentification. Les fichiers internes et les données sont conservés dans le projet."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Darrell Yao Syelemy Hausmel Assa",
+    "section": "",
+    "text": "Portrait de Assa Yao Syelemy Hausmel Darrell\n\n\nJe suis étudiant et je m’intéresse à l’analyse de données et aux questions économiques et sociales. Au fil de mon parcours, je développe mes compétences en programmation avec R et en communication des résultats. Ce site présente mon parcours, mes compétences et mes projets."
+  },
+  {
+    "objectID": "index.html#présentation",
+    "href": "index.html#présentation",
+    "title": "Darrell Yao Syelemy Hausmel Assa",
+    "section": "",
+    "text": "Portrait de Assa Yao Syelemy Hausmel Darrell\n\n\nJe suis étudiant et je m’intéresse à l’analyse de données et aux questions économiques et sociales. Au fil de mon parcours, je développe mes compétences en programmation avec R et en communication des résultats. Ce site présente mon parcours, mes compétences et mes projets."
+  },
+  {
+    "objectID": "index.html#intérêts",
+    "href": "index.html#intérêts",
+    "title": "Darrell Yao Syelemy Hausmel Assa",
+    "section": "Intérêts",
+    "text": "Intérêts\nJe suis étudiant au baccalauréat multidisciplinaire à l’Université Laval depuis l’hiver 2023. Mon parcours associe la statistique, l’économie et une formation complémentaire en mathématiques.\nJe m’intéresse à l’analyse de données économiques et à la rédaction de rapports qui permettent de comprendre les résultats d’une analyse. Mes projets universitaires mobilisent notamment la régression et l’analyse de données avec R.\nCe site présente une sélection de mes travaux ."
+  },
+  {
+    "objectID": "index.html#explorer-mes-travaux",
+    "href": "index.html#explorer-mes-travaux",
+    "title": "Darrell Yao Syelemy Hausmel Assa",
+    "section": "Explorer mes travaux",
+    "text": "Explorer mes travaux\n\nParcours et compétences\nRéalisations commentées\nDéclaration IA\n\n\n\n\n\n\n\nNoteSite en préparation\n\n\n\nDeux réalisations sont présentées. La relecture personnelle, les réflexions sur les apprentissages et la validation des informations publiques restent à finaliser."
+  },
+  {
+    "objectID": "index.html#liens",
+    "href": "index.html#liens",
+    "title": "Darrell Yao Syelemy Hausmel Assa",
+    "section": "Liens",
+    "text": "Liens\n\nGitHub: https://github.com/identifiant\nSite publié: https://identifiant.github.io/nom-du-depot/\nPortfolio public ou trace publique, si autorisé:"
+  },
+  {
+    "objectID": "declaration-ia.html",
+    "href": "declaration-ia.html",
+    "title": "Déclaration IA",
+    "section": "",
+    "text": "Indiquer ici les usages significatifs de l’IA générative qui ont influencé le texte, la structure, le code ou le design du site.\nPour chaque usage significatif:\n\noutil utilisé;\ntâche demandée;\néléments conservés;\nvérifications effectuées;\nmodifications apportées.\n\nSi aucun usage significatif n’a influencé le site, écrire:\n\nAucun usage significatif de l’IA générative n’a influencé le site remis."
+  },
+  {
+    "objectID": "parcours.html",
+    "href": "parcours.html",
+    "title": "Parcours et compétences",
+    "section": "",
+    "text": "Étudiant au baccalauréat multidisciplinaire à l’Université Laval depuis l’hiver 2023, je suis un parcours associant un certificat en statistique, un certificat en économie et une formation complémentaire en mathématiques.\nMes cours comprennent notamment l’analyse de données, l’échantillonnage, la finance et l’économétrie appliquée qui sont mes cours de reference pour le domaine dans lequel j’aimerais exercee."
+  },
+  {
+    "objectID": "parcours.html#formation",
+    "href": "parcours.html#formation",
+    "title": "Parcours et compétences",
+    "section": "",
+    "text": "Étudiant au baccalauréat multidisciplinaire à l’Université Laval depuis l’hiver 2023, je suis un parcours associant un certificat en statistique, un certificat en économie et une formation complémentaire en mathématiques.\nMes cours comprennent notamment l’analyse de données, l’échantillonnage, la finance et l’économétrie appliquée qui sont mes cours de reference pour le domaine dans lequel j’aimerais exercee."
+  },
+  {
+    "objectID": "parcours.html#compétences",
+    "href": "parcours.html#compétences",
+    "title": "Parcours et compétences",
+    "section": "Compétences",
+    "text": "Compétences\n\n\n\n\n\n\n\nDomaine\nExpérience décrite dans mon CV\n\n\n\n\nProgrammation et analyse statistique\nUtilisation de R dans un projet de régression et connaissance de SAS\n\n\nRégression linéaire\nConstruction d’un modèle et analyse des variables associées à la consommation énergétique\n\n\nAnalyse de données\nProjets sur la reconnaissance faciale et les profils de recharge des véhicules électriques\n\n\nCommunication\nRédaction de rapports d’analyse et expériences de service à la clientèle\n\n\nTravail en équipe\nCollaboration dans des emplois de service et de logistique"
+  },
+  {
+    "objectID": "parcours.html#projets-universitaires",
+    "href": "parcours.html#projets-universitaires",
+    "title": "Parcours et compétences",
+    "section": "Projets universitaires",
+    "text": "Projets universitaires\n\nConsommation énergétique · Automne 2025\nDans un cours de régression, j’ai travaillé à la construction d’un modèle de régression linéaire avec R pour expliquer les variations de consommation énergétique. Le travail comprenait l’analyse des variables et la rédaction d’un rapport.\n\n\nAnalyse de données · Automne 2024\nJ’ai participé à deux projets portant sur une analyse en composantes principales appliquée à la reconnaissance faciale et sur les modèles de recharge de véhicules électriques selon les profils de conducteurs.\nCes descriptions sont issues de mon CV. Les rapports devront être consultés pour détailler les méthodes et les vérifications dans les réalisations commentées."
+  },
+  {
+    "objectID": "parcours.html#expériences-professionnelles",
+    "href": "parcours.html#expériences-professionnelles",
+    "title": "Parcours et compétences",
+    "section": "Expériences professionnelles",
+    "text": "Expériences professionnelles\nMon CV décrit des expériences en logistique chez Labatt ainsi qu’en service à la clientèle chez Couche-Tard, Best Buy et McDonald’s. Elles mobilisent le respect des procédures, la collaboration et la communication avec la clientèle."
+  },
+  {
+    "objectID": "parcours.html#langues-et-intérêts",
+    "href": "parcours.html#langues-et-intérêts",
+    "title": "Parcours et compétences",
+    "section": "Langues et intérêts",
+    "text": "Langues et intérêts\n\nFrançais, langue maternelle.\nAnglais, niveau intermédiaire indiqué au CV.\nIntérêts professionnels pour l’analyse de données économiques, la rédaction de rapports et le travail en équipe."
+  },
+  {
+    "objectID": "parcours.html#apprentissages-et-perspectives",
+    "href": "parcours.html#apprentissages-et-perspectives",
+    "title": "Parcours et compétences",
+    "section": "Apprentissages et perspectives",
+    "text": "Apprentissages et perspectives\nMes connaissances en analyse de données m’ont aidé à comprendre les méthodes statistiques utilisées dans mes travaux. J’ai surtout développé mes compétences en programmation, en correction d’erreurs et en création de quiz, tout en apprenant à utiliser Quarto. Je souhaite maintenant gagner en autonomie dans le débogage du code R et la préparation de documents reproductibles."
+  }
+]

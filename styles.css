@@ -1,0 +1,20 @@
+body { font-family: "Source Sans 3", "Segoe UI", sans-serif; font-size: 1.0625rem; line-height: 1.7; color: #172d3d; background: #fff; }
+.navbar { background: #143449; }
+.navbar .navbar-brand, .navbar .nav-link, .navbar .nav-link.active { color: #fff; }
+.navbar .nav-link:hover { color: #bdece4; }
+h1, h2, h3 { font-weight: 600; letter-spacing: -.02em; }
+h1 { max-width: 24ch; }
+a { color: #086d69; text-underline-offset: .2em; }
+main { padding-bottom: 3rem; }
+@media (max-width: 600px) { body { font-size: 1rem; } h1 { font-size: 2rem; } }
+
+.portrait {
+  float: right;
+  width: 140px;
+  height: auto;
+  margin: 0 0 1.5rem 2rem;
+  border-radius: .4rem;
+}
+@media (max-width: 480px) {
+  .portrait { float: none; display: block; margin: 0 0 1.5rem; }
+}

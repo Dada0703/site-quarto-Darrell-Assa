@@ -1,0 +1,48 @@
+---
+title: "Parcours et compétences"
+---
+
+## Formation
+
+Étudiant au baccalauréat multidisciplinaire à l’Université Laval depuis l’hiver 2023, je suis un parcours associant un certificat en statistique, un certificat en économie et une formation complémentaire en mathématiques.
+
+Mes cours comprennent notamment l’analyse de données, l’échantillonnage, la finance et l’économétrie appliquée qui sont 
+mes cours de reference pour le domaine dans lequel j'aimerais exercee.
+
+## Compétences
+
+| Domaine | Expérience décrite dans mon CV |
+|---|---|
+| Programmation et analyse statistique | Utilisation de R dans un projet de régression et connaissance de SAS |
+| Régression linéaire | Construction d’un modèle et analyse des variables associées à la consommation énergétique |
+| Analyse de données | Projets sur la reconnaissance faciale et les profils de recharge des véhicules électriques |
+| Communication | Rédaction de rapports d’analyse et expériences de service à la clientèle |
+| Travail en équipe | Collaboration dans des emplois de service et de logistique |
+
+## Projets universitaires
+
+### Consommation énergétique · Automne 2025
+
+Dans un cours de régression, j’ai travaillé à la construction d’un modèle de régression linéaire avec R pour expliquer les variations de consommation énergétique. Le travail comprenait l’analyse des variables et la rédaction d’un rapport.
+
+### Analyse de données · Automne 2024
+
+J’ai participé à deux projets portant sur une analyse en composantes principales appliquée à la reconnaissance faciale et sur les modèles de recharge de véhicules électriques selon les profils de conducteurs.
+
+Ces descriptions sont issues de mon CV. Les rapports devront être consultés pour détailler les méthodes et les vérifications dans les réalisations commentées.
+
+## Expériences professionnelles
+
+Mon CV décrit des expériences en logistique chez Labatt ainsi qu’en service à la clientèle chez Couche-Tard, Best Buy et McDonald’s. Elles mobilisent le respect des procédures, la collaboration et la communication avec la clientèle.
+
+## Langues et intérêts
+
+- Français, langue maternelle.
+- Anglais, niveau intermédiaire indiqué au CV.
+- Intérêts professionnels pour l’analyse de données économiques, la rédaction de rapports et le travail en équipe.
+
+## Apprentissages et perspectives
+
+Mes connaissances en analyse de données m’ont aidé à comprendre les méthodes statistiques utilisées dans mes travaux. J’ai surtout développé mes compétences en programmation, en correction d’erreurs et en création de quiz, tout en apprenant à utiliser Quarto. Je souhaite maintenant gagner en autonomie dans le débogage du code R et la préparation de documents reproductibles.
+
+
