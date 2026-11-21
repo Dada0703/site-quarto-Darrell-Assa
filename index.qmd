@@ -32,6 +32,7 @@ Deux réalisations sont présentées. La relecture personnelle, les réflexions 
 
 ## Liens
 
-- GitHub: <https://github.com/identifiant>
-- Site publié: <https://identifiant.github.io/nom-du-depot/>
-- Portfolio public ou trace publique, si autorisé: <lien>
+- [Mon profil GitHub](https://github.com/Dada0703)
+- [Mon site personnel](https://dada0703.github.io/site-quarto-Darrell-Assa/)
+- [Code source du site](https://github.com/Dada0703/site-quarto-Darrell-Assa)
+- [Mes réalisations commentées](realisations.qmd)

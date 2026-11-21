@@ -2,16 +2,26 @@
 title: "Déclaration IA"
 ---
 
-Indiquer ici les usages significatifs de l’IA générative qui ont influencé le texte, la structure, le code ou le design du site.
+## Outil utilisé
 
-Pour chaque usage significatif:
+J’ai utilisé Codex, un outil d’OpenAI, pour m’aider à préparer mon site personnel Quarto.
 
-- outil utilisé;
-- tâche demandée;
-- éléments conservés;
-- vérifications effectuées;
-- modifications apportées.
+## Tâches demandées
 
-Si aucun usage significatif n’a influencé le site, écrire:
+L’outil m’a aidé à adapter le gabarit du cours, organiser les pages, proposer une mise en page et reformuler des textes à partir de mon CV. 
 
-> Aucun usage significatif de l’IA générative n’a influencé le site remis.
+J’ai également demandé de l’aide pour le rendu Quarto, l’affichage de ma photo et les étapes de publication sur GitHub Pages.
+
+## Éléments conservés
+
+J’ai conservé la structure des quatre pages, les styles proposés et plusieurs formulations concernant mon parcours, les réalisations et les choix techniques. Les informations sur ma contribution au projet-equipe 5 pour le cours STT-4230.
+
+## Vérifications effectuées
+
+Codex a exécuté le rendu Quarto et corrigé une erreur liée au fichier de thème manquant. Il a aussi recalculé le modèle de régression sur les données de séismes et effectué des contrôles numériques sur les données et le calcul de l’ACP.
+
+Ces vérifications étaient ciblées..
+
+## Modifications apportées
+
+J’ai fourni quelques informations  et mon CV, confirmé ma contribution à l’introduction et aux principes de l’ACP, puis précisé ma réflexion sur les apprentissages. Les difficultés que j’ai indiquées concernaient la correction des erreurs, la création des quiz et l’apprentissage de Quarto.
