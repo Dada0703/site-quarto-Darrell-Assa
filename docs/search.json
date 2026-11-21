@@ -53,14 +53,49 @@
     "href": "index.html#liens",
     "title": "Darrell Yao Syelemy Hausmel Assa",
     "section": "Liens",
-    "text": "Liens\n\nGitHub: https://github.com/identifiant\nSite publié: https://identifiant.github.io/nom-du-depot/\nPortfolio public ou trace publique, si autorisé:"
+    "text": "Liens\n\nMon profil GitHub\nMon site personnel\nCode source du site\nMes réalisations commentées"
   },
   {
     "objectID": "declaration-ia.html",
     "href": "declaration-ia.html",
     "title": "Déclaration IA",
     "section": "",
-    "text": "Indiquer ici les usages significatifs de l’IA générative qui ont influencé le texte, la structure, le code ou le design du site.\nPour chaque usage significatif:\n\noutil utilisé;\ntâche demandée;\néléments conservés;\nvérifications effectuées;\nmodifications apportées.\n\nSi aucun usage significatif n’a influencé le site, écrire:\n\nAucun usage significatif de l’IA générative n’a influencé le site remis."
+    "text": "J’ai utilisé Codex, un outil d’OpenAI, pour m’aider à préparer mon site personnel Quarto."
+  },
+  {
+    "objectID": "declaration-ia.html#outil-utilisé",
+    "href": "declaration-ia.html#outil-utilisé",
+    "title": "Déclaration IA",
+    "section": "",
+    "text": "J’ai utilisé Codex, un outil d’OpenAI, pour m’aider à préparer mon site personnel Quarto."
+  },
+  {
+    "objectID": "declaration-ia.html#tâches-demandées",
+    "href": "declaration-ia.html#tâches-demandées",
+    "title": "Déclaration IA",
+    "section": "Tâches demandées",
+    "text": "Tâches demandées\nL’outil m’a aidé à adapter le gabarit du cours, organiser les pages, proposer une mise en page et reformuler des textes à partir de mon CV.\nJ’ai également demandé de l’aide pour le rendu Quarto, l’affichage de ma photo et les étapes de publication sur GitHub Pages."
+  },
+  {
+    "objectID": "declaration-ia.html#éléments-conservés",
+    "href": "declaration-ia.html#éléments-conservés",
+    "title": "Déclaration IA",
+    "section": "Éléments conservés",
+    "text": "Éléments conservés\nJ’ai conservé la structure des quatre pages, les styles proposés et plusieurs formulations concernant mon parcours, les réalisations et les choix techniques. Les informations sur ma contribution au projet-equipe 5 pour le cours STT-4230."
+  },
+  {
+    "objectID": "declaration-ia.html#vérifications-effectuées",
+    "href": "declaration-ia.html#vérifications-effectuées",
+    "title": "Déclaration IA",
+    "section": "Vérifications effectuées",
+    "text": "Vérifications effectuées\nCodex a exécuté le rendu Quarto et corrigé une erreur liée au fichier de thème manquant. Il a aussi recalculé le modèle de régression sur les données de séismes et effectué des contrôles numériques sur les données et le calcul de l’ACP.\nCes vérifications étaient ciblées.."
+  },
+  {
+    "objectID": "declaration-ia.html#modifications-apportées",
+    "href": "declaration-ia.html#modifications-apportées",
+    "title": "Déclaration IA",
+    "section": "Modifications apportées",
+    "text": "Modifications apportées\nJ’ai fourni quelques informations et mon CV, confirmé ma contribution à l’introduction et aux principes de l’ACP, puis précisé ma réflexion sur les apprentissages. Les difficultés que j’ai indiquées concernaient la correction des erreurs, la création des quiz et l’apprentissage de Quarto."
   },
   {
     "objectID": "parcours.html",
