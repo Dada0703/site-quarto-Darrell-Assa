@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Réalisations – Prénom Nom</title>
+<title>Réalisations – Darrell Assa</title>
 <style>
 
 span.smallcaps{font-variant: small-caps;}
@@ -4012,7 +4012,7 @@ vertical-align: -.125em;
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Prénom Nom</span>
+    <span class="navbar-title">Darrell Assa</span>
     </a>
   </div>
             <div id="quarto-search" class title="Recherche"></div>
@@ -4070,6 +4070,26 @@ vertical-align: -.125em;
   <li><a href="#compétences-et-limites-1" id="toc-compétences-et-limites-1" class="nav-link" data-scroll-target="#compétences-et-limites-1">Compétences et limites</a></li>
   <li><a href="#trace-source-1" id="toc-trace-source-1" class="nav-link" data-scroll-target="#trace-source-1">Trace source</a></li>
   </ul></li>
+  <li><a href="#english" id="toc-english" class="nav-link" data-scroll-target="#english">English version</a>
+  <ul class="collapse">
+  <li><a href="#portfolio-en" id="toc-portfolio-en" class="nav-link" data-scroll-target="#portfolio-en">Exploring earthquakes with R</a>
+  <ul class="collapse">
+  <li><a href="#context-and-output" id="toc-context-and-output" class="nav-link" data-scroll-target="#context-and-output">Context and output</a></li>
+  <li><a href="#tools-and-technical-choices" id="toc-tools-and-technical-choices" class="nav-link" data-scroll-target="#tools-and-technical-choices">Tools and technical choices</a></li>
+  <li><a href="#checks" id="toc-checks" class="nav-link" data-scroll-target="#checks">Checks</a></li>
+  <li><a href="#skills-and-limitations" id="toc-skills-and-limitations" class="nav-link" data-scroll-target="#skills-and-limitations">Skills and limitations</a></li>
+  <li><a href="#source" id="toc-source" class="nav-link" data-scroll-target="#source">Source</a></li>
+  </ul></li>
+  <li><a href="#projet-en" id="toc-projet-en" class="nav-link" data-scroll-target="#projet-en">Explaining PCA through an interactive tutorial</a>
+  <ul class="collapse">
+  <li><a href="#context-and-team-output" id="toc-context-and-team-output" class="nav-link" data-scroll-target="#context-and-team-output">Context and team output</a></li>
+  <li><a href="#my-contribution" id="toc-my-contribution" class="nav-link" data-scroll-target="#my-contribution">My contribution</a></li>
+  <li><a href="#tools-and-technical-choices-1" id="toc-tools-and-technical-choices-1" class="nav-link" data-scroll-target="#tools-and-technical-choices-1">Tools and technical choices</a></li>
+  <li><a href="#checks-1" id="toc-checks-1" class="nav-link" data-scroll-target="#checks-1">Checks</a></li>
+  <li><a href="#skills-learning-and-limitations" id="toc-skills-learning-and-limitations" class="nav-link" data-scroll-target="#skills-learning-and-limitations">Skills, learning and limitations</a></li>
+  <li><a href="#source-1" id="toc-source-1" class="nav-link" data-scroll-target="#source-1">Source</a></li>
+  </ul></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -4116,7 +4136,6 @@ vertical-align: -.125em;
 <h3 class="anchored" data-anchor-id="compétences-et-limites">Compétences et limites</h3>
 <p>Cette trace montre une pratique de la visualisation exploratoire, de la régression simple et de la comparaison de représentations.</p>
 <p>L’erreur résiduelle décrit les écarts au modèle ajusté. Une amélioration serait de compléter l’analyse par les diagnostics des résidus et une évaluation sur des observations réservées. Le nombre de stations dépend aussi des conditions de détection et de la couverture du réseau.</p>
-<p>Le cours d’analyse de données que j’avais déjà suivi m’avait familiarisé avec l’ACP. La compréhension de la méthode m’a donc posé peu de difficultés. Les principales difficultés ont été de corriger les erreurs de programmation, de créer les quiz du tutoriel et d’apprendre à utiliser Quarto dans le cadre du cours. Ce travail m’a permis de développer ma pratique du débogage et de la création de supports pédagogiques. Je souhaite encore gagner en autonomie dans ces tâches.</p>
 </section>
 <section id="trace-source" class="level3">
 <h3 class="anchored" data-anchor-id="trace-source">Trace source</h3>
@@ -4155,10 +4174,75 @@ vertical-align: -.125em;
 <section id="trace-source-1" class="level3">
 <h3 class="anchored" data-anchor-id="trace-source-1">Trace source</h3>
 <p>Projet de l’équipe 05, <code>reports/tutoriel_acp.Rmd</code>, version consultée au commit <code>f6a8c4e</code>. Le dépôt source reste sur authentification. Les fichiers internes et les données sont conservés dans le projet.</p>
-
-
+<hr>
 </section>
 </section>
+<section id="english" class="level1" lang="en">
+<h1>English version</h1>
+<section id="portfolio-en" class="level2">
+<h2 class="anchored" data-anchor-id="portfolio-en">Exploring earthquakes with R</h2>
+<section id="context-and-output" class="level3">
+<h3 class="anchored" data-anchor-id="context-and-output">Context and output</h3>
+<p>In week 6 of my STT-4230 portfolio, I explored the public data included in R’s <code>quakes</code> dataset. My script examines the relationship between earthquake magnitude and the number of stations reporting each event.</p>
+<p>I produced frequency plots, a histogram and a scatterplot, then compared a linear regression line with a LOWESS smooth.</p>
+</section>
+<section id="tools-and-technical-choices" class="level3">
+<h3 class="anchored" data-anchor-id="tools-and-technical-choices">Tools and technical choices</h3>
+<p>I used base R graphics to compare representations without additional dependencies. Randomly shifting points with <code>jitter()</code> helps distinguish overlapping observations. My script uses <code>set.seed(123)</code> before adding jitter to make this representation reproducible.</p>
+<p>The regression summarises the relationship with a straight line. LOWESS helps assess whether this simplifies the observed pattern too much. The choice of representation therefore depends on the question and on overlapping observations.</p>
+</section>
+<section id="checks" class="level3">
+<h3 class="anchored" data-anchor-id="checks">Checks</h3>
+<p>While preparing this website, Codex recalculated <code>lm(stations ~ mag, data = quakes)</code> in R. The dataset contains 1,000 observations and the residual standard error, rounded to one decimal place, is 11.5 stations.</p>
+<p>This targeted check covers the model and its numerical summary. My complete portfolio script still needs to be run in a clean session.</p>
+</section>
+<section id="skills-and-limitations" class="level3">
+<h3 class="anchored" data-anchor-id="skills-and-limitations">Skills and limitations</h3>
+<p>This work demonstrates my practice in exploratory visualisation, simple regression and comparison of graphical representations.</p>
+<p>The residual error describes deviations from the fitted model. I could extend the analysis with residual diagnostics and evaluation on held-out observations. The number of reporting stations also depends on detection conditions and network coverage.</p>
+</section>
+<section id="source" class="level3">
+<h3 class="anchored" data-anchor-id="source">Source</h3>
+<p>Individual portfolio, <code>semaines/semaine-06/labo semaine 06.R</code>. Access to the repository requires authentication. This page provides a public summary.</p>
+</section>
+</section>
+<section id="projet-en" class="level2">
+<h2 class="anchored" data-anchor-id="projet-en">Explaining PCA through an interactive tutorial</h2>
+<section id="context-and-team-output" class="level3">
+<h3 class="anchored" data-anchor-id="context-and-team-output">Context and team output</h3>
+<p>My team’s project is a tutorial on principal component analysis (PCA) with R. It explains variable preparation, component selection and interpretation using aggregated socioeconomic data from Statistics Canada’s 2021 Census.</p>
+<p>The reviewed version includes an application to a Canadian dataset with 293 census divisions and 13 quantitative indicators. It includes an experiment on measurement units and a projection whose angle can be adjusted.</p>
+</section>
+<section id="my-contribution" class="level3">
+<h3 class="anchored" data-anchor-id="my-contribution">My contribution</h3>
+<p>I worked on the introduction and the principles of the method. Using my GitHub account Dada0703, I developed explanations of centring and scaling, principal components and projection. These contributions are documented in particular in commit <code>32ac196</code> of the team project.</p>
+</section>
+<section id="tools-and-technical-choices-1" class="level3">
+<h3 class="anchored" data-anchor-id="tools-and-technical-choices-1">Tools and technical choices</h3>
+<p>Our tutorial uses R Markdown, <code>learnr</code> and Shiny for exercises and interactions. It also uses <code>prcomp()</code>, FactoMineR and factoextra for PCA and its visualisation.</p>
+<p>Centring and scaling are appropriate when indicators use different units. In the tutorial’s experiment, expressing income in dollars or thousands of dollars yields the same squared component coefficients after scaling.</p>
+<p>The tutorial requires an R server for Shiny interactions. On this personal website, I describe the approach in a static page compatible with GitHub Pages.</p>
+</section>
+<section id="checks-1" class="level3">
+<h3 class="anchored" data-anchor-id="checks-1">Checks</h3>
+<p>During preparation of this website, Codex checked that the 13 indicators were numeric, had no missing values and had strictly positive variance. A centred and scaled PCA was then recalculated. The first two components retain approximately 62.6% of the total variance.</p>
+<p>The invariance of squared component coefficients after converting income to thousands of dollars and scaling was also checked numerically, using a tolerance of 10 to the power of minus 10.</p>
+<p>These checks were performed in R to prepare this summary. The tutorial’s complete interactive behaviour still needs to be checked in its Shiny environment.</p>
+</section>
+<section id="skills-learning-and-limitations" class="level3">
+<h3 class="anchored" data-anchor-id="skills-learning-and-limitations">Skills, learning and limitations</h3>
+<p>Our team’s work combines statistical explanation, programming and educational design. PCA helps explore territorial profiles, and its results depend on variable selection and preparation.</p>
+<p>The original proposal refers to Quebec, while the current version also uses a Canadian dataset. Aligning the documentation with the actual scope of the analysis is one possible improvement.</p>
+<p>My previous data analysis course had already familiarised me with PCA, so understanding the method caused few difficulties. My main challenges were fixing programming errors, creating the tutorial quizzes and learning to use Quarto in the course. This work helped me develop my debugging and educational content creation skills. I would like to become more independent in these tasks.</p>
+</section>
+<section id="source-1" class="level3">
+<h3 class="anchored" data-anchor-id="source-1">Source</h3>
+<p>Team 05 project, <code>reports/tutoriel_acp.Rmd</code>, reviewed at commit <code>f6a8c4e</code>. The source repository requires authentication. Internal files and data remain in the project.</p>
+</section>
+</section>
+</section>
+
+
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

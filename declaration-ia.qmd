@@ -2,6 +2,7 @@
 title: "Déclaration IA"
 ---
 
+
 ## Outil utilisé
 
 J’ai utilisé Codex, un outil d’OpenAI, pour m’aider à préparer mon site personnel Quarto.
@@ -25,3 +26,43 @@ Ces vérifications étaient ciblées..
 ## Modifications apportées
 
 J’ai fourni quelques informations  et mon CV, confirmé ma contribution à l’introduction et aux principes de l’ACP, puis précisé ma réflexion sur les apprentissages. Les difficultés que j’ai indiquées concernaient la correction des erreurs, la création des quiz et l’apprentissage de Quarto.
+
+## Traduction du site
+
+J’ai également utilisé Codex pour traduire les quatre pages et présenter chaque traduction après le contenu français.
+
+---
+
+::: {lang=en}
+
+# English version {#english}
+
+## Tool used
+
+I used Codex, an OpenAI tool, to help prepare my personal Quarto website.
+
+## Tasks requested
+
+The tool helped me adapt the course template, organise the pages, suggest a layout and rephrase text based on my résumé.
+
+I also requested help with Quarto rendering, displaying my photo and publishing the website through GitHub Pages.
+
+## Elements retained
+
+I retained the four-page structure, the suggested styles and several formulations concerning my background, achievements and technical choices, including information about my contribution to the Team 5 project for STT-4230.
+
+## Checks performed
+
+Codex rendered the Quarto website and corrected an error caused by a missing theme file. It also recalculated the regression model using the earthquake data and performed numerical checks on the data and the PCA calculations.
+
+These checks were targeted.
+
+## Changes made
+
+I provided some information and my résumé, confirmed my contribution to the introduction and principles of PCA, and clarified my reflection on what I learned. The difficulties I identified involved correcting errors, creating quizzes and learning to use Quarto.
+
+## Website translation
+
+I also used Codex to translate the four pages and place each translation after the French content.
+
+:::

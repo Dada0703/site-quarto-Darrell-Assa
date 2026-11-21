@@ -4,14 +4,14 @@
     "href": "realisations.html",
     "title": "Réalisations",
     "section": "",
-    "text": "Dans mon portfolio STT-4230, le travail de la semaine 6 explore les données publiques intégrées à R dans le jeu de données quakes. Le script examine notamment la relation entre la magnitude et le nombre de stations ayant rapporté chaque événement.\nIl produit des graphiques de fréquences, un histogramme et un nuage de points. Il compare ensuite une droite de régression linéaire et une courbe de lissage LOWESS.\n\n\n\nLes fonctions graphiques de base de R permettent de comparer plusieurs représentations sans dépendance supplémentaire. Le décalage aléatoire des points avec jitter() aide à distinguer les observations qui se superposent. Le script fixe une graine avec set.seed(123) avant ce décalage pour rendre cette représentation reproductible.\nLa régression résume la relation par une droite. LOWESS aide à examiner si cette forme simplifie trop la tendance observée. Le choix de la représentation dépend donc de la question et de la superposition des observations.\n\n\n\nLors de la préparation de ce site, le modèle lm(stations ~ mag, data = quakes) a été recalculé avec R. Le jeu de données comprend 1 000 observations et l’erreur standard résiduelle arrondie à une décimale vaut 11,5 stations.\nCette vérification ciblée porte sur le modèle et son indicateur numérique. Le script complet du portfolio reste à exécuter dans une session propre.\n\n\n\nCette trace montre une pratique de la visualisation exploratoire, de la régression simple et de la comparaison de représentations.\nL’erreur résiduelle décrit les écarts au modèle ajusté. Une amélioration serait de compléter l’analyse par les diagnostics des résidus et une évaluation sur des observations réservées. Le nombre de stations dépend aussi des conditions de détection et de la couverture du réseau.\nLe cours d’analyse de données que j’avais déjà suivi m’avait familiarisé avec l’ACP. La compréhension de la méthode m’a donc posé peu de difficultés. Les principales difficultés ont été de corriger les erreurs de programmation, de créer les quiz du tutoriel et d’apprendre à utiliser Quarto dans le cadre du cours. Ce travail m’a permis de développer ma pratique du débogage et de la création de supports pédagogiques. Je souhaite encore gagner en autonomie dans ces tâches.\n\n\n\nPortfolio individuel, semaines/semaine-06/labo semaine 06.R. Le dépôt est accessible sur authentification. Cette page en présente une synthèse publique."
+    "text": "Dans mon portfolio STT-4230, le travail de la semaine 6 explore les données publiques intégrées à R dans le jeu de données quakes. Le script examine notamment la relation entre la magnitude et le nombre de stations ayant rapporté chaque événement.\nIl produit des graphiques de fréquences, un histogramme et un nuage de points. Il compare ensuite une droite de régression linéaire et une courbe de lissage LOWESS.\n\n\n\nLes fonctions graphiques de base de R permettent de comparer plusieurs représentations sans dépendance supplémentaire. Le décalage aléatoire des points avec jitter() aide à distinguer les observations qui se superposent. Le script fixe une graine avec set.seed(123) avant ce décalage pour rendre cette représentation reproductible.\nLa régression résume la relation par une droite. LOWESS aide à examiner si cette forme simplifie trop la tendance observée. Le choix de la représentation dépend donc de la question et de la superposition des observations.\n\n\n\nLors de la préparation de ce site, le modèle lm(stations ~ mag, data = quakes) a été recalculé avec R. Le jeu de données comprend 1 000 observations et l’erreur standard résiduelle arrondie à une décimale vaut 11,5 stations.\nCette vérification ciblée porte sur le modèle et son indicateur numérique. Le script complet du portfolio reste à exécuter dans une session propre.\n\n\n\nCette trace montre une pratique de la visualisation exploratoire, de la régression simple et de la comparaison de représentations.\nL’erreur résiduelle décrit les écarts au modèle ajusté. Une amélioration serait de compléter l’analyse par les diagnostics des résidus et une évaluation sur des observations réservées. Le nombre de stations dépend aussi des conditions de détection et de la couverture du réseau.\n\n\n\nPortfolio individuel, semaines/semaine-06/labo semaine 06.R. Le dépôt est accessible sur authentification. Cette page en présente une synthèse publique."
   },
   {
     "objectID": "realisations.html#portfolio",
     "href": "realisations.html#portfolio",
     "title": "Réalisations",
     "section": "",
-    "text": "Dans mon portfolio STT-4230, le travail de la semaine 6 explore les données publiques intégrées à R dans le jeu de données quakes. Le script examine notamment la relation entre la magnitude et le nombre de stations ayant rapporté chaque événement.\nIl produit des graphiques de fréquences, un histogramme et un nuage de points. Il compare ensuite une droite de régression linéaire et une courbe de lissage LOWESS.\n\n\n\nLes fonctions graphiques de base de R permettent de comparer plusieurs représentations sans dépendance supplémentaire. Le décalage aléatoire des points avec jitter() aide à distinguer les observations qui se superposent. Le script fixe une graine avec set.seed(123) avant ce décalage pour rendre cette représentation reproductible.\nLa régression résume la relation par une droite. LOWESS aide à examiner si cette forme simplifie trop la tendance observée. Le choix de la représentation dépend donc de la question et de la superposition des observations.\n\n\n\nLors de la préparation de ce site, le modèle lm(stations ~ mag, data = quakes) a été recalculé avec R. Le jeu de données comprend 1 000 observations et l’erreur standard résiduelle arrondie à une décimale vaut 11,5 stations.\nCette vérification ciblée porte sur le modèle et son indicateur numérique. Le script complet du portfolio reste à exécuter dans une session propre.\n\n\n\nCette trace montre une pratique de la visualisation exploratoire, de la régression simple et de la comparaison de représentations.\nL’erreur résiduelle décrit les écarts au modèle ajusté. Une amélioration serait de compléter l’analyse par les diagnostics des résidus et une évaluation sur des observations réservées. Le nombre de stations dépend aussi des conditions de détection et de la couverture du réseau.\nLe cours d’analyse de données que j’avais déjà suivi m’avait familiarisé avec l’ACP. La compréhension de la méthode m’a donc posé peu de difficultés. Les principales difficultés ont été de corriger les erreurs de programmation, de créer les quiz du tutoriel et d’apprendre à utiliser Quarto dans le cadre du cours. Ce travail m’a permis de développer ma pratique du débogage et de la création de supports pédagogiques. Je souhaite encore gagner en autonomie dans ces tâches.\n\n\n\nPortfolio individuel, semaines/semaine-06/labo semaine 06.R. Le dépôt est accessible sur authentification. Cette page en présente une synthèse publique."
+    "text": "Dans mon portfolio STT-4230, le travail de la semaine 6 explore les données publiques intégrées à R dans le jeu de données quakes. Le script examine notamment la relation entre la magnitude et le nombre de stations ayant rapporté chaque événement.\nIl produit des graphiques de fréquences, un histogramme et un nuage de points. Il compare ensuite une droite de régression linéaire et une courbe de lissage LOWESS.\n\n\n\nLes fonctions graphiques de base de R permettent de comparer plusieurs représentations sans dépendance supplémentaire. Le décalage aléatoire des points avec jitter() aide à distinguer les observations qui se superposent. Le script fixe une graine avec set.seed(123) avant ce décalage pour rendre cette représentation reproductible.\nLa régression résume la relation par une droite. LOWESS aide à examiner si cette forme simplifie trop la tendance observée. Le choix de la représentation dépend donc de la question et de la superposition des observations.\n\n\n\nLors de la préparation de ce site, le modèle lm(stations ~ mag, data = quakes) a été recalculé avec R. Le jeu de données comprend 1 000 observations et l’erreur standard résiduelle arrondie à une décimale vaut 11,5 stations.\nCette vérification ciblée porte sur le modèle et son indicateur numérique. Le script complet du portfolio reste à exécuter dans une session propre.\n\n\n\nCette trace montre une pratique de la visualisation exploratoire, de la régression simple et de la comparaison de représentations.\nL’erreur résiduelle décrit les écarts au modèle ajusté. Une amélioration serait de compléter l’analyse par les diagnostics des résidus et une évaluation sur des observations réservées. Le nombre de stations dépend aussi des conditions de détection et de la couverture du réseau.\n\n\n\nPortfolio individuel, semaines/semaine-06/labo semaine 06.R. Le dépôt est accessible sur authentification. Cette page en présente une synthèse publique."
   },
   {
     "objectID": "realisations.html#projet",
@@ -19,6 +19,20 @@
     "title": "Réalisations",
     "section": "Expliquer l’ACP par un tutoriel interactif",
     "text": "Expliquer l’ACP par un tutoriel interactif\n\nContexte et production collective\nLe projet de l’équipe 05 est un tutoriel sur l’analyse en composantes principales avec R. Il explique la préparation des variables, le choix des axes et l’interprétation des résultats à partir de données socioéconomiques agrégées du Recensement 2021 de Statistique Canada.\nLa version consultée comporte une application à une base canadienne de 293 divisions de recensement et 13 indicateurs quantitatifs. Elle contient notamment une expérience sur les unités de mesure et une projection dont on peut faire varier l’angle.\n\n\nContribution personnelle\nMa contribution porte sur l’introduction et les principes de la méthode. Sous le compte GitHub Dada0703, j’ai travaillé sur les explications du centrage-réduction, de la construction des axes et de la projection. Ces éléments sont documentés notamment dans le commit 32ac196 du projet collectif.\n\n\nOutils et choix technique\nLe tutoriel utilise R Markdown, learnr et Shiny pour les exercices et les interactions. Il mobilise notamment prcomp(), FactoMineR et factoextra pour l’ACP et sa représentation.\nLe centrage-réduction est pertinent lorsque les indicateurs ont des unités différentes. Dans l’expérience proposée, exprimer le revenu en dollars ou en milliers de dollars conduit aux mêmes coefficients au carré après réduction.\nLe tutoriel nécessite un serveur R pour ses interactions Shiny. Le site personnel présente sa démarche dans une page statique compatible avec GitHub Pages.\n\n\nVérifications\nLors de la préparation du site, les 13 indicateurs ont été contrôlés pour vérifier leur type numérique, l’absence de valeurs manquantes et une variance strictement positive. Une ACP centrée-réduite a ensuite été recalculée. Les deux premiers axes conservent environ 62,6 % de la variance totale.\nL’invariance des coefficients au carré après conversion du revenu en milliers de dollars et réduction a également été vérifiée numériquement, avec une tolérance de 10 puissance moins 10.\nCes contrôles ont été effectués dans R pour préparer cette synthèse. Le fonctionnement complet des interactions du tutoriel reste à vérifier dans son environnement Shiny.\n\n\nCompétences et limites\nLa réalisation collective associe explication statistique, programmation et conception pédagogique. L’ACP permet d’explorer des profils territoriaux. Les résultats dépendent du choix des variables et de leur préparation.\nLa proposition initiale mentionne le Québec tandis que la version actuelle utilise aussi une base canadienne. Harmoniser la documentation avec le périmètre effectivement analysé constitue une amélioration concrète.\nLe cours d’analyse de données que j’avais déjà suivi m’avait familiarisé avec l’ACP. La compréhension de la méthode m’a donc posé peu de difficultés. Les principales difficultés ont été de corriger les erreurs de programmation, de créer les quiz du tutoriel et d’apprendre à utiliser Quarto dans le cadre du cours. Ce travail m’a permis de développer ma pratique du débogage et de la création de supports pédagogiques. Je souhaite encore gagner en autonomie dans ces tâches.\n\n\nTrace source\nProjet de l’équipe 05, reports/tutoriel_acp.Rmd, version consultée au commit f6a8c4e. Le dépôt source reste sur authentification. Les fichiers internes et les données sont conservés dans le projet."
+  },
+  {
+    "objectID": "realisations.html#portfolio-en",
+    "href": "realisations.html#portfolio-en",
+    "title": "Réalisations",
+    "section": "Exploring earthquakes with R",
+    "text": "Exploring earthquakes with R\n\nContext and output\nIn week 6 of my STT-4230 portfolio, I explored the public data included in R’s quakes dataset. My script examines the relationship between earthquake magnitude and the number of stations reporting each event.\nI produced frequency plots, a histogram and a scatterplot, then compared a linear regression line with a LOWESS smooth.\n\n\nTools and technical choices\nI used base R graphics to compare representations without additional dependencies. Randomly shifting points with jitter() helps distinguish overlapping observations. My script uses set.seed(123) before adding jitter to make this representation reproducible.\nThe regression summarises the relationship with a straight line. LOWESS helps assess whether this simplifies the observed pattern too much. The choice of representation therefore depends on the question and on overlapping observations.\n\n\nChecks\nWhile preparing this website, Codex recalculated lm(stations ~ mag, data = quakes) in R. The dataset contains 1,000 observations and the residual standard error, rounded to one decimal place, is 11.5 stations.\nThis targeted check covers the model and its numerical summary. My complete portfolio script still needs to be run in a clean session.\n\n\nSkills and limitations\nThis work demonstrates my practice in exploratory visualisation, simple regression and comparison of graphical representations.\nThe residual error describes deviations from the fitted model. I could extend the analysis with residual diagnostics and evaluation on held-out observations. The number of reporting stations also depends on detection conditions and network coverage.\n\n\nSource\nIndividual portfolio, semaines/semaine-06/labo semaine 06.R. Access to the repository requires authentication. This page provides a public summary."
+  },
+  {
+    "objectID": "realisations.html#projet-en",
+    "href": "realisations.html#projet-en",
+    "title": "Réalisations",
+    "section": "Explaining PCA through an interactive tutorial",
+    "text": "Explaining PCA through an interactive tutorial\n\nContext and team output\nMy team’s project is a tutorial on principal component analysis (PCA) with R. It explains variable preparation, component selection and interpretation using aggregated socioeconomic data from Statistics Canada’s 2021 Census.\nThe reviewed version includes an application to a Canadian dataset with 293 census divisions and 13 quantitative indicators. It includes an experiment on measurement units and a projection whose angle can be adjusted.\n\n\nMy contribution\nI worked on the introduction and the principles of the method. Using my GitHub account Dada0703, I developed explanations of centring and scaling, principal components and projection. These contributions are documented in particular in commit 32ac196 of the team project.\n\n\nTools and technical choices\nOur tutorial uses R Markdown, learnr and Shiny for exercises and interactions. It also uses prcomp(), FactoMineR and factoextra for PCA and its visualisation.\nCentring and scaling are appropriate when indicators use different units. In the tutorial’s experiment, expressing income in dollars or thousands of dollars yields the same squared component coefficients after scaling.\nThe tutorial requires an R server for Shiny interactions. On this personal website, I describe the approach in a static page compatible with GitHub Pages.\n\n\nChecks\nDuring preparation of this website, Codex checked that the 13 indicators were numeric, had no missing values and had strictly positive variance. A centred and scaled PCA was then recalculated. The first two components retain approximately 62.6% of the total variance.\nThe invariance of squared component coefficients after converting income to thousands of dollars and scaling was also checked numerically, using a tolerance of 10 to the power of minus 10.\nThese checks were performed in R to prepare this summary. The tutorial’s complete interactive behaviour still needs to be checked in its Shiny environment.\n\n\nSkills, learning and limitations\nOur team’s work combines statistical explanation, programming and educational design. PCA helps explore territorial profiles, and its results depend on variable selection and preparation.\nThe original proposal refers to Quebec, while the current version also uses a Canadian dataset. Aligning the documentation with the actual scope of the analysis is one possible improvement.\nMy previous data analysis course had already familiarised me with PCA, so understanding the method caused few difficulties. My main challenges were fixing programming errors, creating the tutorial quizzes and learning to use Quarto in the course. This work helped me develop my debugging and educational content creation skills. I would like to become more independent in these tasks.\n\n\nSource\nTeam 05 project, reports/tutoriel_acp.Rmd, reviewed at commit f6a8c4e. The source repository requires authentication. Internal files and data remain in the project."
   },
   {
     "objectID": "index.html",
@@ -54,6 +68,34 @@
     "title": "Darrell Yao Syelemy Hausmel Assa",
     "section": "Liens",
     "text": "Liens\n\nMon profil GitHub\nMon site personnel\nCode source du site\nMes réalisations commentées"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Darrell Yao Syelemy Hausmel Assa",
+    "section": "About me",
+    "text": "About me\n\n\n\nPortrait of Darrell Assa\n\n\nI am a student interested in data analysis and economic and social issues. Throughout my studies, I am developing my R programming and communication skills. This website presents my background, skills and projects."
+  },
+  {
+    "objectID": "index.html#interests",
+    "href": "index.html#interests",
+    "title": "Darrell Yao Syelemy Hausmel Assa",
+    "section": "Interests",
+    "text": "Interests\nI have been studying towards a multidisciplinary bachelor’s degree at Université Laval since winter 2023. My studies combine a certificate in statistics, a certificate in economics and complementary training in mathematics.\nI am interested in economic data analysis and in writing reports that help readers understand analytical results. My university projects involve regression and data analysis with R.\nThis website presents a selection of my work."
+  },
+  {
+    "objectID": "index.html#explore-my-work",
+    "href": "index.html#explore-my-work",
+    "title": "Darrell Yao Syelemy Hausmel Assa",
+    "section": "Explore my work",
+    "text": "Explore my work\n\nBackground and skills\nSelected work\nAI disclosure"
+  },
+  {
+    "objectID": "index.html#links",
+    "href": "index.html#links",
+    "title": "Darrell Yao Syelemy Hausmel Assa",
+    "section": "Links",
+    "text": "Links\n\nMy GitHub profile\nMy personal website\nWebsite source code"
   },
   {
     "objectID": "declaration-ia.html",
@@ -96,6 +138,55 @@
     "title": "Déclaration IA",
     "section": "Modifications apportées",
     "text": "Modifications apportées\nJ’ai fourni quelques informations et mon CV, confirmé ma contribution à l’introduction et aux principes de l’ACP, puis précisé ma réflexion sur les apprentissages. Les difficultés que j’ai indiquées concernaient la correction des erreurs, la création des quiz et l’apprentissage de Quarto."
+  },
+  {
+    "objectID": "declaration-ia.html#traduction-du-site",
+    "href": "declaration-ia.html#traduction-du-site",
+    "title": "Déclaration IA",
+    "section": "Traduction du site",
+    "text": "Traduction du site\nJ’ai également utilisé Codex pour traduire les quatre pages et présenter chaque traduction après le contenu français."
+  },
+  {
+    "objectID": "declaration-ia.html#tool-used",
+    "href": "declaration-ia.html#tool-used",
+    "title": "Déclaration IA",
+    "section": "Tool used",
+    "text": "Tool used\nI used Codex, an OpenAI tool, to help prepare my personal Quarto website."
+  },
+  {
+    "objectID": "declaration-ia.html#tasks-requested",
+    "href": "declaration-ia.html#tasks-requested",
+    "title": "Déclaration IA",
+    "section": "Tasks requested",
+    "text": "Tasks requested\nThe tool helped me adapt the course template, organise the pages, suggest a layout and rephrase text based on my résumé.\nI also requested help with Quarto rendering, displaying my photo and publishing the website through GitHub Pages."
+  },
+  {
+    "objectID": "declaration-ia.html#elements-retained",
+    "href": "declaration-ia.html#elements-retained",
+    "title": "Déclaration IA",
+    "section": "Elements retained",
+    "text": "Elements retained\nI retained the four-page structure, the suggested styles and several formulations concerning my background, achievements and technical choices, including information about my contribution to the Team 5 project for STT-4230."
+  },
+  {
+    "objectID": "declaration-ia.html#checks-performed",
+    "href": "declaration-ia.html#checks-performed",
+    "title": "Déclaration IA",
+    "section": "Checks performed",
+    "text": "Checks performed\nCodex rendered the Quarto website and corrected an error caused by a missing theme file. It also recalculated the regression model using the earthquake data and performed numerical checks on the data and the PCA calculations.\nThese checks were targeted."
+  },
+  {
+    "objectID": "declaration-ia.html#changes-made",
+    "href": "declaration-ia.html#changes-made",
+    "title": "Déclaration IA",
+    "section": "Changes made",
+    "text": "Changes made\nI provided some information and my résumé, confirmed my contribution to the introduction and principles of PCA, and clarified my reflection on what I learned. The difficulties I identified involved correcting errors, creating quizzes and learning to use Quarto."
+  },
+  {
+    "objectID": "declaration-ia.html#website-translation",
+    "href": "declaration-ia.html#website-translation",
+    "title": "Déclaration IA",
+    "section": "Website translation",
+    "text": "Website translation\nI also used Codex to translate the four pages and place each translation after the French content."
   },
   {
     "objectID": "parcours.html",
@@ -145,5 +236,47 @@
     "title": "Parcours et compétences",
     "section": "Apprentissages et perspectives",
     "text": "Apprentissages et perspectives\nMes connaissances en analyse de données m’ont aidé à comprendre les méthodes statistiques utilisées dans mes travaux. J’ai surtout développé mes compétences en programmation, en correction d’erreurs et en création de quiz, tout en apprenant à utiliser Quarto. Je souhaite maintenant gagner en autonomie dans le débogage du code R et la préparation de documents reproductibles."
+  },
+  {
+    "objectID": "parcours.html#education",
+    "href": "parcours.html#education",
+    "title": "Parcours et compétences",
+    "section": "Education",
+    "text": "Education\nI have been studying towards a multidisciplinary bachelor’s degree at Université Laval since winter 2023. My studies combine a certificate in statistics, a certificate in economics and complementary training in mathematics.\nMy courses include data analysis, sampling, finance and applied econometrics. These subjects provide a foundation for the field in which I would like to work."
+  },
+  {
+    "objectID": "parcours.html#skills",
+    "href": "parcours.html#skills",
+    "title": "Parcours et compétences",
+    "section": "Skills",
+    "text": "Skills\n\n\n\n\n\n\n\nArea\nExperience described in my résumé\n\n\n\n\nProgramming and statistical analysis\nUsing R in a regression project and knowledge of SAS\n\n\nLinear regression\nBuilding a model and analysing variables associated with energy consumption\n\n\nData analysis\nProjects on facial recognition and electric vehicle charging patterns\n\n\nCommunication\nWriting analytical reports and working in customer service\n\n\nTeamwork\nCollaborating in service and logistics roles"
+  },
+  {
+    "objectID": "parcours.html#university-projects",
+    "href": "parcours.html#university-projects",
+    "title": "Parcours et compétences",
+    "section": "University projects",
+    "text": "University projects\n\nEnergy consumption · Fall 2025\nIn a regression course, I worked on a linear regression model in R to explain variations in energy consumption. The work included analysing variables and writing a report.\n\n\nData analysis · Fall 2024\nI participated in two projects involving principal component analysis applied to facial recognition and electric vehicle charging patterns based on driver profiles.\nThese descriptions are based on my résumé. The reports would need to be reviewed to provide further details about the methods and checks used."
+  },
+  {
+    "objectID": "parcours.html#work-experience",
+    "href": "parcours.html#work-experience",
+    "title": "Parcours et compétences",
+    "section": "Work experience",
+    "text": "Work experience\nMy experience includes logistics at Labatt and customer service at Couche-Tard, Best Buy and McDonald’s. These roles involve following procedures, collaborating with colleagues and communicating with customers."
+  },
+  {
+    "objectID": "parcours.html#languages-and-interests",
+    "href": "parcours.html#languages-and-interests",
+    "title": "Parcours et compétences",
+    "section": "Languages and interests",
+    "text": "Languages and interests\n\nFrench, native language.\nEnglish, intermediate level as listed in my résumé.\nProfessional interests in economic data analysis, analytical reporting and teamwork."
+  },
+  {
+    "objectID": "parcours.html#learning-and-next-steps",
+    "href": "parcours.html#learning-and-next-steps",
+    "title": "Parcours et compétences",
+    "section": "Learning and next steps",
+    "text": "Learning and next steps\nMy knowledge of data analysis helped me understand the statistical methods used in my work. I mainly developed my programming, debugging and quiz creation skills while learning to use Quarto. I now want to become more independent in debugging R code and preparing reproducible documents."
   }
 ]

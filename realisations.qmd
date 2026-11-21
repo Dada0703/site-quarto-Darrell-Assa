@@ -2,6 +2,7 @@
 title: "Réalisations"
 ---
 
+
 ## Explorer les séismes avec R {#portfolio}
 
 ### Contexte et production
@@ -27,8 +28,6 @@ Cette vérification ciblée porte sur le modèle et son indicateur numérique. L
 Cette trace montre une pratique de la visualisation exploratoire, de la régression simple et de la comparaison de représentations.
 
 L’erreur résiduelle décrit les écarts au modèle ajusté. Une amélioration serait de compléter l’analyse par les diagnostics des résidus et une évaluation sur des observations réservées. Le nombre de stations dépend aussi des conditions de détection et de la couverture du réseau.
-
-Le cours d’analyse de données que j’avais déjà suivi m’avait familiarisé avec l’ACP. La compréhension de la méthode m’a donc posé peu de difficultés. Les principales difficultés ont été de corriger les erreurs de programmation, de créer les quiz du tutoriel et d’apprendre à utiliser Quarto dans le cadre du cours. Ce travail m’a permis de développer ma pratique du débogage et de la création de supports pédagogiques. Je souhaite encore gagner en autonomie dans ces tâches.
 
 ### Trace source
 
@@ -74,3 +73,80 @@ Le cours d’analyse de données que j’avais déjà suivi m’avait familiaris
 
 Projet de l’équipe 05, `reports/tutoriel_acp.Rmd`, version consultée au commit `f6a8c4e`. Le dépôt source reste sur authentification. Les fichiers internes et les données sont conservés dans le projet.
 
+---
+
+::: {lang=en}
+
+# English version {#english}
+
+## Exploring earthquakes with R {#portfolio-en}
+
+### Context and output
+
+In week 6 of my STT-4230 portfolio, I explored the public data included in R’s `quakes` dataset. My script examines the relationship between earthquake magnitude and the number of stations reporting each event.
+
+I produced frequency plots, a histogram and a scatterplot, then compared a linear regression line with a LOWESS smooth.
+
+### Tools and technical choices
+
+I used base R graphics to compare representations without additional dependencies. Randomly shifting points with `jitter()` helps distinguish overlapping observations. My script uses `set.seed(123)` before adding jitter to make this representation reproducible.
+
+The regression summarises the relationship with a straight line. LOWESS helps assess whether this simplifies the observed pattern too much. The choice of representation therefore depends on the question and on overlapping observations.
+
+### Checks
+
+While preparing this website, Codex recalculated `lm(stations ~ mag, data = quakes)` in R. The dataset contains 1,000 observations and the residual standard error, rounded to one decimal place, is 11.5 stations.
+
+This targeted check covers the model and its numerical summary. My complete portfolio script still needs to be run in a clean session.
+
+### Skills and limitations
+
+This work demonstrates my practice in exploratory visualisation, simple regression and comparison of graphical representations.
+
+The residual error describes deviations from the fitted model. I could extend the analysis with residual diagnostics and evaluation on held-out observations. The number of reporting stations also depends on detection conditions and network coverage.
+
+### Source
+
+Individual portfolio, `semaines/semaine-06/labo semaine 06.R`. Access to the repository requires authentication. This page provides a public summary.
+
+## Explaining PCA through an interactive tutorial {#projet-en}
+
+### Context and team output
+
+My team’s project is a tutorial on principal component analysis (PCA) with R. It explains variable preparation, component selection and interpretation using aggregated socioeconomic data from Statistics Canada’s 2021 Census.
+
+The reviewed version includes an application to a Canadian dataset with 293 census divisions and 13 quantitative indicators. It includes an experiment on measurement units and a projection whose angle can be adjusted.
+
+### My contribution
+
+I worked on the introduction and the principles of the method. Using my GitHub account Dada0703, I developed explanations of centring and scaling, principal components and projection. These contributions are documented in particular in commit `32ac196` of the team project.
+
+### Tools and technical choices
+
+Our tutorial uses R Markdown, `learnr` and Shiny for exercises and interactions. It also uses `prcomp()`, FactoMineR and factoextra for PCA and its visualisation.
+
+Centring and scaling are appropriate when indicators use different units. In the tutorial’s experiment, expressing income in dollars or thousands of dollars yields the same squared component coefficients after scaling.
+
+The tutorial requires an R server for Shiny interactions. On this personal website, I describe the approach in a static page compatible with GitHub Pages.
+
+### Checks
+
+During preparation of this website, Codex checked that the 13 indicators were numeric, had no missing values and had strictly positive variance. A centred and scaled PCA was then recalculated. The first two components retain approximately 62.6% of the total variance.
+
+The invariance of squared component coefficients after converting income to thousands of dollars and scaling was also checked numerically, using a tolerance of 10 to the power of minus 10.
+
+These checks were performed in R to prepare this summary. The tutorial’s complete interactive behaviour still needs to be checked in its Shiny environment.
+
+### Skills, learning and limitations
+
+Our team’s work combines statistical explanation, programming and educational design. PCA helps explore territorial profiles, and its results depend on variable selection and preparation.
+
+The original proposal refers to Quebec, while the current version also uses a Canadian dataset. Aligning the documentation with the actual scope of the analysis is one possible improvement.
+
+My previous data analysis course had already familiarised me with PCA, so understanding the method caused few difficulties. My main challenges were fixing programming errors, creating the tutorial quizzes and learning to use Quarto in the course. This work helped me develop my debugging and educational content creation skills. I would like to become more independent in these tasks.
+
+### Source
+
+Team 05 project, `reports/tutoriel_acp.Rmd`, reviewed at commit `f6a8c4e`. The source repository requires authentication. Internal files and data remain in the project.
+
+:::

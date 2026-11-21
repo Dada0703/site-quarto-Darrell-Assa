@@ -2,6 +2,7 @@
 title: "Parcours et compétences"
 ---
 
+
 ## Formation
 
 Étudiant au baccalauréat multidisciplinaire à l’Université Laval depuis l’hiver 2023, je suis un parcours associant un certificat en statistique, un certificat en économie et une formation complémentaire en mathématiques.
@@ -45,4 +46,52 @@ Mon CV décrit des expériences en logistique chez Labatt ainsi qu’en service 
 
 Mes connaissances en analyse de données m’ont aidé à comprendre les méthodes statistiques utilisées dans mes travaux. J’ai surtout développé mes compétences en programmation, en correction d’erreurs et en création de quiz, tout en apprenant à utiliser Quarto. Je souhaite maintenant gagner en autonomie dans le débogage du code R et la préparation de documents reproductibles.
 
+---
 
+::: {lang=en}
+
+# English version {#english}
+
+## Education
+
+I have been studying towards a multidisciplinary bachelor’s degree at Université Laval since winter 2023. My studies combine a certificate in statistics, a certificate in economics and complementary training in mathematics.
+
+My courses include data analysis, sampling, finance and applied econometrics. These subjects provide a foundation for the field in which I would like to work.
+
+## Skills
+
+| Area | Experience described in my résumé |
+|---|---|
+| Programming and statistical analysis | Using R in a regression project and knowledge of SAS |
+| Linear regression | Building a model and analysing variables associated with energy consumption |
+| Data analysis | Projects on facial recognition and electric vehicle charging patterns |
+| Communication | Writing analytical reports and working in customer service |
+| Teamwork | Collaborating in service and logistics roles |
+
+## University projects
+
+### Energy consumption · Fall 2025
+
+In a regression course, I worked on a linear regression model in R to explain variations in energy consumption. The work included analysing variables and writing a report.
+
+### Data analysis · Fall 2024
+
+I participated in two projects involving principal component analysis applied to facial recognition and electric vehicle charging patterns based on driver profiles.
+
+These descriptions are based on my résumé. The reports would need to be reviewed to provide further details about the methods and checks used.
+
+## Work experience
+
+My experience includes logistics at Labatt and customer service at Couche-Tard, Best Buy and McDonald’s. These roles involve following procedures, collaborating with colleagues and communicating with customers.
+
+## Languages and interests
+
+- French, native language.
+- English, intermediate level as listed in my résumé.
+- Professional interests in economic data analysis, analytical reporting and teamwork.
+
+## Learning and next steps
+
+My knowledge of data analysis helped me understand the statistical methods used in my work. I mainly developed my programming, debugging and quiz creation skills while learning to use Quarto. I now want to become more independent in debugging R code and preparing reproducible documents.
+
+:::

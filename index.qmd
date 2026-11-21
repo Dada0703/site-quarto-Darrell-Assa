@@ -3,9 +3,10 @@ title: "Darrell Yao Syelemy Hausmel Assa"
 toc: false
 ---
 
+
 ## Présentation
 
-![Portrait de Assa Yao Syelemy Hausmel Darrell](images/portrait.jpg){.portrait width=140 height=191}
+![Portrait de Assa Yao Syelemy Hausmel Darrell](images/portrait.jpeg){.portrait width=140 height=191}
 
 Je suis étudiant et je m’intéresse à l’analyse de données et aux questions économiques et sociales. Au fil de mon parcours, je développe mes compétences en programmation avec R et en communication des résultats. Ce site présente mon parcours, mes compétences et mes projets.
 
@@ -36,3 +37,37 @@ Deux réalisations sont présentées. La relecture personnelle, les réflexions 
 - [Mon site personnel](https://dada0703.github.io/site-quarto-Darrell-Assa/)
 - [Code source du site](https://github.com/Dada0703/site-quarto-Darrell-Assa)
 - [Mes réalisations commentées](realisations.qmd)
+
+---
+
+::: {lang=en}
+
+# English version {#english}
+
+## About me
+
+![Portrait of Darrell Assa](images/portrait.jpeg){.portrait width=180}
+
+I am a student interested in data analysis and economic and social issues. Throughout my studies, I am developing my R programming and communication skills. This website presents my background, skills and projects.
+
+## Interests
+
+I have been studying towards a multidisciplinary bachelor’s degree at Université Laval since winter 2023. My studies combine a certificate in statistics, a certificate in economics and complementary training in mathematics.
+
+I am interested in economic data analysis and in writing reports that help readers understand analytical results. My university projects involve regression and data analysis with R.
+
+This website presents a selection of my work.
+
+## Explore my work
+
+- [Background and skills](parcours.qmd#english)
+- [Selected work](realisations.qmd#english)
+- [AI disclosure](declaration-ia.qmd#english)
+
+## Links
+
+- [My GitHub profile](https://github.com/Dada0703)
+- [My personal website](https://dada0703.github.io/site-quarto-Darrell-Assa/)
+- [Website source code](https://github.com/Dada0703/site-quarto-Darrell-Assa)
+
+:::
