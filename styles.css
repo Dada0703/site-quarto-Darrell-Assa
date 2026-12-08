@@ -9,12 +9,63 @@ main { padding-bottom: 3rem; }
 @media (max-width: 600px) { body { font-size: 1rem; } h1 { font-size: 2rem; } }
 
 .portrait {
-  float: right;
-  width: 140px;
+  display: block;
+  width: 100%;
   height: auto;
-  margin: 0 0 1.5rem 2rem;
-  border-radius: .4rem;
+  border-radius: .75rem;
 }
-@media (max-width: 480px) {
-  .portrait { float: none; display: block; margin: 0 0 1.5rem; }
+
+.profile-hero {
+  display: grid;
+  grid-template-columns: minmax(130px, 190px) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.25rem, 4vw, 2.75rem);
+  margin: 1.25rem 0 2.5rem;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: #edf5f4;
+  border: 1px solid #cadfdc;
+  border-radius: 1rem;
+}
+
+.profile-hero > p { margin: 0; }
+.profile-copy h1 { margin-top: 0; font-size: clamp(1.85rem, 4vw, 2.75rem); }
+.profile-focus { font-weight: 650; color: #31566b; }
+.profile-link { display: inline-block; margin: .35rem .55rem; }
+
+.profile-action {
+  display: inline-block;
+  padding: .45rem .85rem;
+  border-radius: .4rem;
+  background: #08615e;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.profile-action:hover, .profile-action:focus-visible { background: #143449; color: #fff; }
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  background: #f7fafb;
+  border: 1px solid #d8e1e6;
+  border-top: 3px solid #08615e;
+  border-radius: .65rem;
+}
+
+.project-card :is(h3, h4) { margin-top: 0; }
+.project-card p:last-child { margin: auto 0 0; font-weight: 600; }
+.profile-french { margin-top: 2.75rem; border-top: 1px solid #d8e1e6; }
+
+@media (max-width: 620px) {
+  .profile-hero, .project-grid { grid-template-columns: 1fr; }
+  .portrait { width: min(165px, 100%); }
 }

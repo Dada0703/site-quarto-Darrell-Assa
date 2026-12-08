@@ -1,6 +1,11 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - index.qmd
+    - parcours.qmd
+    - realisations.qmd
+    - declaration-ia.qmd
 
 lang: fr
 

@@ -4001,7 +4001,7 @@ vertical-align: -.125em;
 }</script>
 
 
-<style type="text/css">body { font-family: "Source Sans 3", "Segoe UI", sans-serif; font-size: 1.0625rem; line-height: 1.7; color: #172d3d; background: #fff; }.navbar { background: #143449; }.navbar .navbar-brand, .navbar .nav-link, .navbar .nav-link.active { color: #fff; }.navbar .nav-link:hover { color: #bdece4; }h1, h2, h3 { font-weight: 600; letter-spacing: -.02em; }h1 { max-width: 24ch; }a { color: #086d69; text-underline-offset: .2em; }main { padding-bottom: 3rem; }@media (max-width: 600px) { body { font-size: 1rem; } h1 { font-size: 2rem; } }.portrait {float: right;width: 140px;height: auto;margin: 0 0 1.5rem 2rem;border-radius: .4rem;}@media (max-width: 480px) {.portrait { float: none; display: block; margin: 0 0 1.5rem; }}</style>
+<style type="text/css">body { font-family: "Source Sans 3", "Segoe UI", sans-serif; font-size: 1.0625rem; line-height: 1.7; color: #172d3d; background: #fff; }.navbar { background: #143449; }.navbar .navbar-brand, .navbar .nav-link, .navbar .nav-link.active { color: #fff; }.navbar .nav-link:hover { color: #bdece4; }h1, h2, h3 { font-weight: 600; letter-spacing: -.02em; }h1 { max-width: 24ch; }a { color: #086d69; text-underline-offset: .2em; }main { padding-bottom: 3rem; }@media (max-width: 600px) { body { font-size: 1rem; } h1 { font-size: 2rem; } }.portrait {display: block;width: 100%;height: auto;border-radius: .75rem;}.profile-hero {display: grid;grid-template-columns: minmax(130px, 190px) minmax(0, 1fr);align-items: start;gap: clamp(1.25rem, 4vw, 2.75rem);margin: 1.25rem 0 2.5rem;padding: clamp(1.25rem, 4vw, 2.5rem);background: #edf5f4;border: 1px solid #cadfdc;border-radius: 1rem;}.profile-hero > p { margin: 0; }.profile-copy h1 { margin-top: 0; font-size: clamp(1.85rem, 4vw, 2.75rem); }.profile-focus { font-weight: 650; color: #31566b; }.profile-link { display: inline-block; margin: .35rem .55rem; }.profile-action {display: inline-block;padding: .45rem .85rem;border-radius: .4rem;background: #08615e;color: #fff;font-weight: 600;text-decoration: none;}.profile-action:hover, .profile-action:focus-visible { background: #143449; color: #fff; }.project-grid {display: grid;grid-template-columns: repeat(3, minmax(0, 1fr));gap: 1rem;margin: 1.25rem 0;}.project-card {display: flex;flex-direction: column;padding: 1.25rem;background: #f7fafb;border: 1px solid #d8e1e6;border-top: 3px solid #08615e;border-radius: .65rem;}.project-card :is(h3, h4) { margin-top: 0; }.project-card p:last-child { margin: auto 0 0; font-weight: 600; }.profile-french { margin-top: 2.75rem; border-top: 1px solid #d8e1e6; }@media (max-width: 620px) {.profile-hero, .project-grid { grid-template-columns: 1fr; }.portrait { width: min(165px, 100%); }}</style>
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -4053,7 +4053,13 @@ vertical-align: -.125em;
     <h2 id="toc-title">Sur cette page</h2>
    
   <ul>
-  <li><a href="#portfolio" id="toc-portfolio" class="nav-link active" data-scroll-target="#portfolio">Explorer les séismes avec R</a>
+  <li><a href="#teletravail" id="toc-teletravail" class="nav-link active" data-scroll-target="#teletravail">Télétravail et satisfaction au travail</a>
+  <ul class="collapse">
+  <li><a href="#question-et-données" id="toc-question-et-données" class="nav-link" data-scroll-target="#question-et-données">Question et données</a></li>
+  <li><a href="#démarche" id="toc-démarche" class="nav-link" data-scroll-target="#démarche">Démarche</a></li>
+  <li><a href="#résultats-et-limites" id="toc-résultats-et-limites" class="nav-link" data-scroll-target="#résultats-et-limites">Résultats et limites</a></li>
+  </ul></li>
+  <li><a href="#portfolio" id="toc-portfolio" class="nav-link" data-scroll-target="#portfolio">Explorer les séismes avec R</a>
   <ul class="collapse">
   <li><a href="#contexte-et-production" id="toc-contexte-et-production" class="nav-link" data-scroll-target="#contexte-et-production">Contexte et production</a></li>
   <li><a href="#outils-et-choix-technique" id="toc-outils-et-choix-technique" class="nav-link" data-scroll-target="#outils-et-choix-technique">Outils et choix technique</a></li>
@@ -4070,8 +4076,15 @@ vertical-align: -.125em;
   <li><a href="#compétences-et-limites-1" id="toc-compétences-et-limites-1" class="nav-link" data-scroll-target="#compétences-et-limites-1">Compétences et limites</a></li>
   <li><a href="#trace-source-1" id="toc-trace-source-1" class="nav-link" data-scroll-target="#trace-source-1">Trace source</a></li>
   </ul></li>
+  <li><a href="#travaux-pratiques-du-cours-ift-1004" id="toc-travaux-pratiques-du-cours-ift-1004" class="nav-link" data-scroll-target="#travaux-pratiques-du-cours-ift-1004">Travaux pratiques du cours IFT-1004</a></li>
   <li><a href="#english" id="toc-english" class="nav-link" data-scroll-target="#english">English version</a>
   <ul class="collapse">
+  <li><a href="#remote-work" id="toc-remote-work" class="nav-link" data-scroll-target="#remote-work">Remote work and job satisfaction</a>
+  <ul class="collapse">
+  <li><a href="#research-question-and-data" id="toc-research-question-and-data" class="nav-link" data-scroll-target="#research-question-and-data">Research question and data</a></li>
+  <li><a href="#approach" id="toc-approach" class="nav-link" data-scroll-target="#approach">Approach</a></li>
+  <li><a href="#findings-and-limitations" id="toc-findings-and-limitations" class="nav-link" data-scroll-target="#findings-and-limitations">Findings and limitations</a></li>
+  </ul></li>
   <li><a href="#portfolio-en" id="toc-portfolio-en" class="nav-link" data-scroll-target="#portfolio-en">Exploring earthquakes with R</a>
   <ul class="collapse">
   <li><a href="#context-and-output" id="toc-context-and-output" class="nav-link" data-scroll-target="#context-and-output">Context and output</a></li>
@@ -4089,6 +4102,7 @@ vertical-align: -.125em;
   <li><a href="#skills-learning-and-limitations" id="toc-skills-learning-and-limitations" class="nav-link" data-scroll-target="#skills-learning-and-limitations">Skills, learning and limitations</a></li>
   <li><a href="#source-1" id="toc-source-1" class="nav-link" data-scroll-target="#source-1">Source</a></li>
   </ul></li>
+  <li><a href="#ift-1004-assignments" id="toc-ift-1004-assignments" class="nav-link" data-scroll-target="#ift-1004-assignments">IFT-1004 assignments</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -4115,12 +4129,28 @@ vertical-align: -.125em;
 </header>
 
 
+<section id="teletravail" class="level2">
+<h2 class="anchored" data-anchor-id="teletravail">Télétravail et satisfaction au travail</h2>
+<section id="question-et-données" class="level3">
+<h3 class="anchored" data-anchor-id="question-et-données">Question et données</h3>
+<p>Dans le cadre du cours Économétrie appliquée (ECN-3160), mon équipe a étudié le lien entre les heures hebdomadaires de télétravail et la satisfaction au travail. Nous avons aussi examiné le rôle du genre. Notre analyse s’appuie sur 2 444 personnes en emploi ou à leur compte, issues d’une enquête menée aux Pays-Bas en 2024.</p>
+</section>
+<section id="démarche" class="level3">
+<h3 class="anchored" data-anchor-id="démarche">Démarche</h3>
+<p>Nous avons joint deux fichiers d’enquête à l’aide d’un identifiant anonymisé, puis sélectionné et nettoyé les observations. Nous avons comparé plusieurs spécifications de régression en Python avec <code>statsmodels</code>, en tenant compte notamment de l’âge, du salaire, de la profession et du niveau de scolarité.</p>
+</section>
+<section id="résultats-et-limites" class="level3">
+<h3 class="anchored" data-anchor-id="résultats-et-limites">Résultats et limites</h3>
+<p>Dans le modèle retenu, davantage d’heures de télétravail étaient associées à une satisfaction légèrement plus faible. La possibilité d’une causalité inverse empêche d’interpréter cette association comme un effet causal. La non-réponse et les données manquantes limitent aussi la généralisation des résultats.</p>
+</section>
+</section>
 <section id="portfolio" class="level2">
 <h2 class="anchored" data-anchor-id="portfolio">Explorer les séismes avec R</h2>
 <section id="contexte-et-production" class="level3">
 <h3 class="anchored" data-anchor-id="contexte-et-production">Contexte et production</h3>
-<p>Dans mon portfolio STT-4230, le travail de la semaine 6 explore les données publiques intégrées à R dans le jeu de données <code>quakes</code>. Le script examine notamment la relation entre la magnitude et le nombre de stations ayant rapporté chaque événement.</p>
+<p>Mon portfolio STT-4230 s’est étoffé depuis la création de ce site. Le travail de la semaine 6 en est un exemple. J’y explore le jeu de données public <code>quakes</code>, intégré à R, et j’examine la relation entre la magnitude et le nombre de stations ayant rapporté chaque séisme.</p>
 <p>Il produit des graphiques de fréquences, un histogramme et un nuage de points. Il compare ensuite une droite de régression linéaire et une courbe de lissage LOWESS.</p>
+<p>Dans des rapports Quarto plus récents, j’ai utilisé les méthodes S3 de R pour personnaliser l’affichage et le résumé d’un résultat (semaines 10 et 11). J’ai aussi comparé les temps d’exécution de plusieurs méthodes pour découper un vecteur en classes (semaine 12).</p>
 </section>
 <section id="outils-et-choix-technique" class="level3">
 <h3 class="anchored" data-anchor-id="outils-et-choix-technique">Outils et choix technique</h3>
@@ -4139,14 +4169,14 @@ vertical-align: -.125em;
 </section>
 <section id="trace-source" class="level3">
 <h3 class="anchored" data-anchor-id="trace-source">Trace source</h3>
-<p>Portfolio individuel, <code>semaines/semaine-06/labo semaine 06.R</code>. Le dépôt est accessible sur authentification. Cette page en présente une synthèse publique.</p>
+<p><a href="https://github.com/STT-4230-6230/portfolio-stt4230-ysass1">Portfolio individuel STT-4230</a>, <code>semaines/semaine-06/labo semaine 06.R</code>. L’accès au dépôt nécessite une authentification.</p>
 </section>
 </section>
 <section id="projet" class="level2">
 <h2 class="anchored" data-anchor-id="projet">Expliquer l’ACP par un tutoriel interactif</h2>
 <section id="contexte-et-production-collective" class="level3">
 <h3 class="anchored" data-anchor-id="contexte-et-production-collective">Contexte et production collective</h3>
-<p>Le projet de l’équipe 05 est un tutoriel sur l’analyse en composantes principales avec R. Il explique la préparation des variables, le choix des axes et l’interprétation des résultats à partir de données socioéconomiques agrégées du Recensement 2021 de Statistique Canada.</p>
+<p>L’équipe 05 a terminé son tutoriel interactif sur l’analyse en composantes principales avec R. Il explique la préparation des variables, le choix des axes et l’interprétation des résultats à partir de données socioéconomiques agrégées du Recensement 2021 de Statistique Canada.</p>
 <p>La version consultée comporte une application à une base canadienne de 293 divisions de recensement et 13 indicateurs quantitatifs. Elle contient notamment une expérience sur les unités de mesure et une projection dont on peut faire varier l’angle.</p>
 </section>
 <section id="contribution-personnelle" class="level3">
@@ -4174,17 +4204,39 @@ vertical-align: -.125em;
 <section id="trace-source-1" class="level3">
 <h3 class="anchored" data-anchor-id="trace-source-1">Trace source</h3>
 <p>Projet de l’équipe 05, <code>reports/tutoriel_acp.Rmd</code>, version consultée au commit <code>f6a8c4e</code>. Le dépôt source reste sur authentification. Les fichiers internes et les données sont conservés dans le projet.</p>
-<hr>
 </section>
+</section>
+<section id="travaux-pratiques-du-cours-ift-1004" class="level2">
+<h2 class="anchored" data-anchor-id="travaux-pratiques-du-cours-ift-1004">Travaux pratiques du cours IFT-1004</h2>
+<ul>
+<li><a href="https://github.com/Dada0703/IFT-1004-tp1-e24">Travail pratique 1</a>, <a href="https://github.com/Dada0703/ift_1004_tp2">travail pratique 2</a> et <a href="https://github.com/Dada0703/ift-1004-tp3-session_ete">travail pratique 3</a>. Ces dépôts peuvent nécessiter un accès GitHub autorisé.</li>
+</ul>
+<hr>
 </section>
 <section id="english" class="level1" lang="en">
 <h1>English version</h1>
+<section id="remote-work" class="level2">
+<h2 class="anchored" data-anchor-id="remote-work">Remote work and job satisfaction</h2>
+<section id="research-question-and-data" class="level3">
+<h3 class="anchored" data-anchor-id="research-question-and-data">Research question and data</h3>
+<p>For Applied Econometrics (ECN-3160), my team studied the relationship between weekly hours of remote work and job satisfaction. We also examined the role of gender. Our analysis used a sample of 2,444 employed and self-employed people from a 2024 survey in the Netherlands.</p>
+</section>
+<section id="approach" class="level3">
+<h3 class="anchored" data-anchor-id="approach">Approach</h3>
+<p>We merged two survey files using an anonymised identifier, then selected and cleaned the observations. We compared several regression specifications in Python with <code>statsmodels</code>, accounting for factors including age, pay, occupation and education.</p>
+</section>
+<section id="findings-and-limitations" class="level3">
+<h3 class="anchored" data-anchor-id="findings-and-limitations">Findings and limitations</h3>
+<p>In the selected model, more hours of remote work were associated with slightly lower job satisfaction. Possible reverse causality limits causal interpretation. Survey nonresponse and missing data also limit how broadly the findings can be generalised.</p>
+</section>
+</section>
 <section id="portfolio-en" class="level2">
 <h2 class="anchored" data-anchor-id="portfolio-en">Exploring earthquakes with R</h2>
 <section id="context-and-output" class="level3">
 <h3 class="anchored" data-anchor-id="context-and-output">Context and output</h3>
-<p>In week 6 of my STT-4230 portfolio, I explored the public data included in R’s <code>quakes</code> dataset. My script examines the relationship between earthquake magnitude and the number of stations reporting each event.</p>
+<p>My STT-4230 portfolio has grown since I first put this site together. In my week 6 assignment, for example, I used R’s public <code>quakes</code> dataset to examine the relationship between earthquake magnitude and the number of stations reporting each event.</p>
 <p>I produced frequency plots, a histogram and a scatterplot, then compared a linear regression line with a LOWESS smooth.</p>
+<p>In more recent Quarto reports, I used R’s S3 methods to customise how a result is printed and summarised (weeks 10 and 11). I also compared the execution times of several ways to group a vector’s values into intervals (week 12).</p>
 </section>
 <section id="tools-and-technical-choices" class="level3">
 <h3 class="anchored" data-anchor-id="tools-and-technical-choices">Tools and technical choices</h3>
@@ -4203,14 +4255,14 @@ vertical-align: -.125em;
 </section>
 <section id="source" class="level3">
 <h3 class="anchored" data-anchor-id="source">Source</h3>
-<p>Individual portfolio, <code>semaines/semaine-06/labo semaine 06.R</code>. Access to the repository requires authentication. This page provides a public summary.</p>
+<p><a href="https://github.com/STT-4230-6230/portfolio-stt4230-ysass1">Individual STT-4230 portfolio</a>, <code>semaines/semaine-06/labo semaine 06.R</code>. Access to the repository requires authentication.</p>
 </section>
 </section>
 <section id="projet-en" class="level2">
 <h2 class="anchored" data-anchor-id="projet-en">Explaining PCA through an interactive tutorial</h2>
 <section id="context-and-team-output" class="level3">
 <h3 class="anchored" data-anchor-id="context-and-team-output">Context and team output</h3>
-<p>My team’s project is a tutorial on principal component analysis (PCA) with R. It explains variable preparation, component selection and interpretation using aggregated socioeconomic data from Statistics Canada’s 2021 Census.</p>
+<p>My team completed an interactive tutorial on principal component analysis (PCA) with R. It explains variable preparation, component selection and interpretation using aggregated socioeconomic data from Statistics Canada’s 2021 Census.</p>
 <p>The reviewed version includes an application to a Canadian dataset with 293 census divisions and 13 quantitative indicators. It includes an experiment on measurement units and a projection whose angle can be adjusted.</p>
 </section>
 <section id="my-contribution" class="level3">
@@ -4239,6 +4291,12 @@ vertical-align: -.125em;
 <h3 class="anchored" data-anchor-id="source-1">Source</h3>
 <p>Team 05 project, <code>reports/tutoriel_acp.Rmd</code>, reviewed at commit <code>f6a8c4e</code>. The source repository requires authentication. Internal files and data remain in the project.</p>
 </section>
+</section>
+<section id="ift-1004-assignments" class="level2">
+<h2 class="anchored" data-anchor-id="ift-1004-assignments">IFT-1004 assignments</h2>
+<ul>
+<li><a href="https://github.com/Dada0703/IFT-1004-tp1-e24">Assignment 1</a>, <a href="https://github.com/Dada0703/ift_1004_tp2">assignment 2</a> and <a href="https://github.com/Dada0703/ift-1004-tp3-session_ete">assignment 3</a>. These repositories may require authorised GitHub access.</li>
+</ul>
 </section>
 </section>
 

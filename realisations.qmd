@@ -3,13 +3,29 @@ title: "Réalisations"
 ---
 
 
+## Télétravail et satisfaction au travail {#teletravail}
+
+### Question et données
+
+Dans le cadre du cours Économétrie appliquée (ECN-3160), mon équipe a étudié le lien entre les heures hebdomadaires de télétravail et la satisfaction au travail. Nous avons aussi examiné le rôle du genre. Notre analyse s’appuie sur 2 444 personnes en emploi ou à leur compte, issues d’une enquête menée aux Pays-Bas en 2024.
+
+### Démarche
+
+Nous avons joint deux fichiers d’enquête à l’aide d’un identifiant anonymisé, puis sélectionné et nettoyé les observations. Nous avons comparé plusieurs spécifications de régression en Python avec `statsmodels`, en tenant compte notamment de l’âge, du salaire, de la profession et du niveau de scolarité.
+
+### Résultats et limites
+
+Dans le modèle retenu, davantage d’heures de télétravail étaient associées à une satisfaction légèrement plus faible. La possibilité d’une causalité inverse empêche d’interpréter cette association comme un effet causal. La non-réponse et les données manquantes limitent aussi la généralisation des résultats.
+
 ## Explorer les séismes avec R {#portfolio}
 
 ### Contexte et production
 
-Dans mon portfolio STT-4230, le travail de la semaine 6 explore les données publiques intégrées à R dans le jeu de données `quakes`. Le script examine notamment la relation entre la magnitude et le nombre de stations ayant rapporté chaque événement.
+Mon portfolio STT-4230 s’est étoffé depuis la création de ce site. Le travail de la semaine 6 en est un exemple. J’y explore le jeu de données public `quakes`, intégré à R, et j’examine la relation entre la magnitude et le nombre de stations ayant rapporté chaque séisme.
 
 Il produit des graphiques de fréquences, un histogramme et un nuage de points. Il compare ensuite une droite de régression linéaire et une courbe de lissage LOWESS.
+
+Dans des rapports Quarto plus récents, j’ai utilisé les méthodes S3 de R pour personnaliser l’affichage et le résumé d’un résultat (semaines 10 et 11). J’ai aussi comparé les temps d’exécution de plusieurs méthodes pour découper un vecteur en classes (semaine 12).
 
 ### Outils et choix technique
 
@@ -31,13 +47,13 @@ L’erreur résiduelle décrit les écarts au modèle ajusté. Une amélioration
 
 ### Trace source
 
-Portfolio individuel, `semaines/semaine-06/labo semaine 06.R`. Le dépôt est accessible sur authentification. Cette page en présente une synthèse publique.
+[Portfolio individuel STT-4230](https://github.com/STT-4230-6230/portfolio-stt4230-ysass1), `semaines/semaine-06/labo semaine 06.R`. L’accès au dépôt nécessite une authentification.
 
 ## Expliquer l’ACP par un tutoriel interactif {#projet}
 
 ### Contexte et production collective
 
-Le projet de l’équipe 05 est un tutoriel sur l’analyse en composantes principales avec R. Il explique la préparation des variables, le choix des axes et l’interprétation des résultats à partir de données socioéconomiques agrégées du Recensement 2021 de Statistique Canada.
+L’équipe 05 a terminé son tutoriel interactif sur l’analyse en composantes principales avec R. Il explique la préparation des variables, le choix des axes et l’interprétation des résultats à partir de données socioéconomiques agrégées du Recensement 2021 de Statistique Canada.
 
 La version consultée comporte une application à une base canadienne de 293 divisions de recensement et 13 indicateurs quantitatifs. Elle contient notamment une expérience sur les unités de mesure et une projection dont on peut faire varier l’angle.
 
@@ -73,19 +89,39 @@ Le cours d’analyse de données que j’avais déjà suivi m’avait familiaris
 
 Projet de l’équipe 05, `reports/tutoriel_acp.Rmd`, version consultée au commit `f6a8c4e`. Le dépôt source reste sur authentification. Les fichiers internes et les données sont conservés dans le projet.
 
+## Travaux pratiques du cours IFT-1004
+
+- [Travail pratique 1](https://github.com/Dada0703/IFT-1004-tp1-e24), [travail pratique 2](https://github.com/Dada0703/ift_1004_tp2) et [travail pratique 3](https://github.com/Dada0703/ift-1004-tp3-session_ete). Ces dépôts peuvent nécessiter un accès GitHub autorisé.
+
 ---
 
 ::: {lang=en}
 
 # English version {#english}
 
+## Remote work and job satisfaction {#remote-work}
+
+### Research question and data
+
+For Applied Econometrics (ECN-3160), my team studied the relationship between weekly hours of remote work and job satisfaction. We also examined the role of gender. Our analysis used a sample of 2,444 employed and self-employed people from a 2024 survey in the Netherlands.
+
+### Approach
+
+We merged two survey files using an anonymised identifier, then selected and cleaned the observations. We compared several regression specifications in Python with `statsmodels`, accounting for factors including age, pay, occupation and education.
+
+### Findings and limitations
+
+In the selected model, more hours of remote work were associated with slightly lower job satisfaction. Possible reverse causality limits causal interpretation. Survey nonresponse and missing data also limit how broadly the findings can be generalised.
+
 ## Exploring earthquakes with R {#portfolio-en}
 
 ### Context and output
 
-In week 6 of my STT-4230 portfolio, I explored the public data included in R’s `quakes` dataset. My script examines the relationship between earthquake magnitude and the number of stations reporting each event.
+My STT-4230 portfolio has grown since I first put this site together. In my week 6 assignment, for example, I used R’s public `quakes` dataset to examine the relationship between earthquake magnitude and the number of stations reporting each event.
 
 I produced frequency plots, a histogram and a scatterplot, then compared a linear regression line with a LOWESS smooth.
+
+In more recent Quarto reports, I used R’s S3 methods to customise how a result is printed and summarised (weeks 10 and 11). I also compared the execution times of several ways to group a vector’s values into intervals (week 12).
 
 ### Tools and technical choices
 
@@ -107,13 +143,13 @@ The residual error describes deviations from the fitted model. I could extend th
 
 ### Source
 
-Individual portfolio, `semaines/semaine-06/labo semaine 06.R`. Access to the repository requires authentication. This page provides a public summary.
+[Individual STT-4230 portfolio](https://github.com/STT-4230-6230/portfolio-stt4230-ysass1), `semaines/semaine-06/labo semaine 06.R`. Access to the repository requires authentication.
 
 ## Explaining PCA through an interactive tutorial {#projet-en}
 
 ### Context and team output
 
-My team’s project is a tutorial on principal component analysis (PCA) with R. It explains variable preparation, component selection and interpretation using aggregated socioeconomic data from Statistics Canada’s 2021 Census.
+My team completed an interactive tutorial on principal component analysis (PCA) with R. It explains variable preparation, component selection and interpretation using aggregated socioeconomic data from Statistics Canada’s 2021 Census.
 
 The reviewed version includes an application to a Canadian dataset with 293 census divisions and 13 quantitative indicators. It includes an experiment on measurement units and a projection whose angle can be adjusted.
 
@@ -148,5 +184,9 @@ My previous data analysis course had already familiarised me with PCA, so unders
 ### Source
 
 Team 05 project, `reports/tutoriel_acp.Rmd`, reviewed at commit `f6a8c4e`. The source repository requires authentication. Internal files and data remain in the project.
+
+## IFT-1004 assignments
+
+- [Assignment 1](https://github.com/Dada0703/IFT-1004-tp1-e24), [assignment 2](https://github.com/Dada0703/ift_1004_tp2) and [assignment 3](https://github.com/Dada0703/ift-1004-tp3-session_ete). These repositories may require authorised GitHub access.
 
 :::

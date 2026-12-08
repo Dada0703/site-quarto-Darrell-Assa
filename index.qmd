@@ -1,73 +1,113 @@
 ---
 title: "Darrell Yao Syelemy Hausmel Assa"
+title-block-style: none
 toc: false
 ---
 
+:::: {.profile-hero}
 
-## Présentation
+![](images/portrait.jpeg){.portrait fig-alt="Darrell Yao Syelemy Hausmel Assa"}
 
-![Portrait de Assa Yao Syelemy Hausmel Darrell](images/portrait.jpeg){.portrait width=140 height=191}
+::: {.profile-copy lang=en}
 
-Je suis étudiant et je m’intéresse à l’analyse de données et aux questions économiques et sociales. Au fil de mon parcours, je développe mes compétences en programmation avec R et en communication des résultats. Ce site présente mon parcours, mes compétences et mes projets.
+# Darrell Yao Syelemy Hausmel Assa {#english}
 
-## Intérêts
+[Applied econometrics and data analysis]{.profile-focus}
 
- 
-Je suis étudiant au baccalauréat multidisciplinaire à l’Université Laval depuis l’hiver 2023. Mon parcours associe la statistique, l’économie et une formation complémentaire en mathématiques.
+I study economics and statistics at Université Laval, with complementary coursework in mathematics. I use R to explore data, fit statistical models and communicate results. I began my studies in winter 2023 and expect to finish in May 2027.
 
-Je m’intéresse à l’analyse de données économiques et à la rédaction de rapports qui permettent de comprendre les résultats d’une analyse. Mes projets universitaires mobilisent notamment la régression et l’analyse de données avec R.
-
-Ce site présente une sélection de mes travaux .
-
-## Explorer mes travaux
-
-- [Parcours et compétences](parcours.qmd)
-- [Réalisations commentées](realisations.qmd)
-- [Déclaration IA](declaration-ia.qmd)
-
-::: {.callout-note}
-## Site en préparation
-Deux réalisations sont présentées. La relecture personnelle, les réflexions sur les apprentissages et la validation des informations publiques restent à finaliser.
-:::
-
-
-## Liens
-
-- [Mon profil GitHub](https://github.com/Dada0703)
-- [Mon site personnel](https://dada0703.github.io/site-quarto-Darrell-Assa/)
-- [Code source du site](https://github.com/Dada0703/site-quarto-Darrell-Assa)
-- [Mes réalisations commentées](realisations.qmd)
-
----
-
-::: {lang=en}
-
-# English version {#english}
-
-## About me
-
-![Portrait of Darrell Assa](images/portrait.jpeg){.portrait width=180}
-
-I am a student interested in data analysis and economic and social issues. Throughout my studies, I am developing my R programming and communication skills. This website presents my background, skills and projects.
-
-## Interests
-
-I have been studying towards a multidisciplinary bachelor’s degree at Université Laval since winter 2023. My studies combine a certificate in statistics, a certificate in economics and complementary training in mathematics.
-
-I am interested in economic data analysis and in writing reports that help readers understand analytical results. My university projects involve regression and data analysis with R.
-
-This website presents a selection of my work.
-
-## Explore my work
-
-- [Background and skills](parcours.qmd#english)
-- [Selected work](realisations.qmd#english)
-- [AI disclosure](declaration-ia.qmd#english)
-
-## Links
-
-- [My GitHub profile](https://github.com/Dada0703)
-- [My personal website](https://dada0703.github.io/site-quarto-Darrell-Assa/)
-- [Website source code](https://github.com/Dada0703/site-quarto-Darrell-Assa)
+[View selected work](#selected-work){.profile-action} [GitHub profile](https://github.com/Dada0703){.profile-link} [Version française](#francais){.profile-link lang=fr}
 
 :::
+
+::::
+
+::::: {lang=en}
+
+## Selected work {#selected-work}
+
+:::: {.project-grid}
+
+::: {.project-card}
+
+### Remote work and job satisfaction
+
+An applied econometrics team project using Python and survey data from 2,444 workers in the Netherlands.
+
+[Explore the study](realisations.qmd#remote-work)
+
+:::
+
+::: {.project-card}
+
+### Earthquake analysis in R
+
+Exploratory graphics and a comparison of linear regression and LOWESS using R’s earthquake dataset.
+
+[Explore the analysis](realisations.qmd#portfolio-en)
+
+:::
+
+::: {.project-card}
+
+### Interactive PCA tutorial
+
+A completed team project. I contributed explanations of centring and scaling, principal components and projection.
+
+[See my contribution](realisations.qmd#projet-en)
+
+:::
+
+::::
+
+[Education and skills](parcours.qmd#english)
+
+:::::
+
+::::: {.profile-french}
+
+## Profil en français {#francais}
+
+[Économétrie appliquée et analyse de données]{.profile-focus}
+
+J’ai commencé mes études à l’Université Laval à l’hiver 2023. Je poursuis un baccalauréat multidisciplinaire en économique et en statistique, avec une formation complémentaire en mathématiques. J’utilise R pour explorer les données, ajuster des modèles statistiques et communiquer les résultats. Je prévois de terminer mes études en mai 2027.
+
+### Réalisations choisies
+
+:::: {.project-grid}
+
+::: {.project-card}
+
+#### Télétravail et satisfaction au travail
+
+Projet d’économétrie appliquée réalisé en équipe avec Python et des données d’enquête auprès de 2 444 personnes en emploi aux Pays-Bas.
+
+[Consulter l’étude](realisations.qmd#teletravail)
+
+:::
+
+::: {.project-card}
+
+#### Analyse des séismes avec R
+
+Visualisation exploratoire et comparaison d’une régression linéaire et d’un lissage LOWESS sur des données de séismes.
+
+[Consulter l’analyse](realisations.qmd#portfolio)
+
+:::
+
+::: {.project-card}
+
+#### Tutoriel interactif sur l’ACP
+
+Projet d’équipe terminé. J’ai contribué aux explications sur le centrage-réduction, les composantes principales et la projection.
+
+[Voir ma contribution](realisations.qmd#projet)
+
+:::
+
+::::
+
+[Parcours et compétences](parcours.qmd) · [Profil GitHub](https://github.com/Dada0703)
+
+:::::
