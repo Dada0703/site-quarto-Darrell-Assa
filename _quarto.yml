@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - images/portfolio-linkedin.png
   render:
     - index.qmd
     - parcours.qmd
@@ -11,6 +13,7 @@ lang: fr
 
 website:
   title: "Darrell Assa"
+  site-url: https://dada0703.github.io/site-quarto-Darrell-Assa/
   navbar:
     left:
       - text: "Accueil"

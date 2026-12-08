@@ -1,5 +1,10 @@
 ---
 title: "Darrell Yao Syelemy Hausmel Assa"
+open-graph:
+  title: "Portfolio en économétrie et analyse de données | Darrell Assa"
+  description: "Trois projets appliqués en R et Python : télétravail, séismes et analyse en composantes principales."
+  image: images/portfolio-linkedin.png
+  image-alt: "Darrell Assa, portfolio en économétrie appliquée et analyse de données"
 title-block-style: none
 toc: false
 ---
